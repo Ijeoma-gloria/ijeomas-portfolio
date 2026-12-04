@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap");:root{--m:#5a0b2e;--p:#f3a0bd;--ink:#171417;--mut:#6d6468;--soft:#f8f4f6;--line:#e4d9de;--display:"Instrument Serif",serif;--body:"DM Sans",sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:var(--body)}.nav{position:fixed;z-index:20;top:18px;left:50%;transform:translateX(-50%);width:min(1120px,90vw);height:58px;border-radius:99px;background:#1b1116f2;color:#fff;border:1px solid #fff2;display:flex;align-items:center;padding:0 16px}.nav b{font:400 21px var(--display)}.nav nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:28px;font-size:13px}.nav span{margin-left:auto}.eyebrow{font-size:9px;letter-spacing:.16em;color:var(--m);font-weight:600}h1,h2,h3{font-family:var(--display);font-weight:400}.reveal{opacity:0;transform:translateY(36px)}.reveal.in{opacity:1;transform:none;transition:opacity .8s,transform 1s cubic-bezier(.16,.72,.22,1)}footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--mut)}@media(max-width:700px){.nav nav{display:none}}.aher{min-height:100vh;padding:140px 7vw 80px;display:grid;grid-template-columns:1.1fr .7fr;gap:55px;align-items:center;color:#fff;background:linear-gradient(120deg,#39061cdb,#781d43cb,#19060fe8),url("assets/leopard.png") center/380px repeat}.aher .eyebrow{color:#ffc6da}.aher h1{font-size:clamp(68px,7.5vw,115px);line-height:.84;letter-spacing:-.055em;margin:20px 0}.aher h1 em{color:var(--p)}.aher p{max-width:650px;color:#f1e1e7;font-size:17px;line-height:1.55}.photo{position:relative}.photo img{width:100%;height:580px;object-fit:cover;border-radius:240px 240px 30px 30px}.photo small{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:#fff;color:var(--m);padding:7px;border-radius:99px;white-space:nowrap}.course{padding:120px 7vw;display:grid;grid-template-columns:.65fr 1.35fr;gap:75px}.course h2,.journey h2,.things h2{font-size:clamp(58px,6vw,88px);line-height:.88;margin:18px 0}.course em,.journey em,.things em{color:var(--m)}.course p,.things p{color:var(--mut);line-height:1.6}.lesson{border:1px solid var(--line);border-radius:30px;overflow:hidden}.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.tabs>*{padding:15px;text-align:center}.tabs b{background:var(--m);color:#fff}.lessonbody{padding:50px}.lessonbody small{font-size:9px;color:var(--m)}.lessonbody h3{font-size:clamp(38px,4vw,58px);line-height:.96}.lessonbody p{font-size:17px;color:var(--mut);line-height:1.6}.lessonbody button,.serious button{border:0;background:var(--m);color:#fff;padding:12px 17px;border-radius:99px}.journey{padding:120px 7vw;background:var(--soft)}.timeline{display:grid;grid-template-columns:repeat(4,1fr);margin-top:65px}.timeline article{border-top:1px solid var(--m);border-right:1px solid var(--line);padding:28px;min-height:240px}.timeline b{color:var(--m)}.timeline small{display:block;color:var(--m);margin:55px 0 8px;font-size:9px}.timeline h3{font-size:28px}.things{padding:120px 7vw;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tiles span{min-height:165px;border-radius:28px;background:var(--soft);display:grid;place-items:center;color:var(--m);font-size:10px;letter-spacing:.14em}.tiles span:nth-child(2),.tiles span:nth-child(3){background:var(--m);color:#fff}.serious{text-align:center;background:#15090e;color:#fff;padding:100px}.serious small{color:var(--p)}.serious h2{font-size:65px;margin:15px}.serious button+button{background:transparent;border:1px solid #fff}@media(max-width:800px){.aher,.course,.things{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.aher h1{font-size:70px}}.nav .logo{font:400 21px var(--display);color:#fff;text-decoration:none}.nav nav a{color:#fff;text-decoration:none;opacity:.64}.nav nav a:hover,.nav nav a.active{opacity:1}
+.nav-actions{margin-left:auto;display:flex;gap:7px}.theme-dot,.hamb{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff20;background:#ffffff10;color:#fff}.hamb{display:none}.drawer,.scrim{display:none}
+@media(max-width:700px){.hamb{display:block}.nav nav{display:none}.drawer{display:flex;position:fixed;z-index:100;right:0;top:0;height:100dvh;width:min(84vw,360px);background:#15090e;color:#fff;flex-direction:column;padding:80px 28px 30px;transform:translateX(102%);transition:.3s}.drawer.open{transform:none}.drawer a{color:#fff;text-decoration:none;font:400 28px var(--display);padding:15px 0;border-bottom:1px solid #ffffff1a}.drawer-close{position:absolute;right:22px;top:22px;width:42px;height:42px;border-radius:50%;border:1px solid #fff3;background:transparent;color:#fff;font-size:24px}.scrim{position:fixed;inset:0;z-index:90;background:#0007}.scrim.open{display:block}}
+
+/* ===== ABOUT V2 ===== */
+
+/* Wide, quiet editorial grid across the light page areas. */
+.course,.journey,.video-story{
+  background-image:
+    linear-gradient(rgba(90,11,46,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(90,11,46,.035) 1px,transparent 1px);
+  background-size:96px 96px;
+}
+
+/* Make leopard repeat less visibly tiled without changing the visual identity. */
+.aher{
+  background:
+    linear-gradient(120deg,rgba(57,6,28,.88),rgba(120,29,67,.80),rgba(25,6,15,.91)),
+    url("assets/leopard.png") center/620px auto repeat!important;
+}
+
+/* Stronger editorial side-entry motion. */
+.reveal.from-left{transform:translateX(-55px)}
+.reveal.from-right{transform:translateX(55px)}
+.reveal.from-left.in,.reveal.from-right.in{transform:translateX(0)}
+.reveal.in{
+  transition:opacity .9s cubic-bezier(.16,.72,.22,1),transform 1.25s cubic-bezier(.16,.72,.22,1);
+}
+
+/* Course navigation now supports forward AND back. */
+.lesson-nav{display:flex;gap:8px;margin-top:25px}
+.lesson-nav button{border:1px solid var(--m);background:var(--m);color:#fff;padding:12px 17px;border-radius:99px}
+.lesson-nav .back{background:transparent;color:var(--m)}
+.lesson-nav .back:disabled{opacity:.35}
+
+/* Clearer timeline story. */
+.journey-intro{max-width:680px;color:var(--mut);font-size:17px;line-height:1.6}
+.timeline article p{color:var(--mut);font-size:14px;line-height:1.55}
+.timeline article strong{color:var(--ink);font-weight:600}
+
+/* Video replaces redundant personality tiles. */
+.video-story{padding:120px 7vw;display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
+.video-story h2{font-size:clamp(58px,6vw,88px);line-height:.88;margin:18px 0}
+.video-story h2 em{color:var(--m)}
+.video-story p{color:var(--mut);font-size:17px;line-height:1.6;max-width:560px}
+.video-frame{border-radius:30px;padding:10px;background:#fff;border:1px solid var(--line);box-shadow:0 20px 60px rgba(90,11,46,.08)}
+.video-placeholder{aspect-ratio:16/9;border-radius:22px;background:linear-gradient(135deg,#2c0718,#761d43);color:#fff;display:grid;place-items:center;align-content:center;gap:15px}
+.video-placeholder button{width:64px;height:64px;border-radius:50%;border:1px solid #ffffff66;background:#ffffff16;color:#fff;font-size:18px}
+.video-placeholder span{font-size:9px;letter-spacing:.14em;color:#f7d9e4}
+
+/* Quiz options are actual controls. */
+.quiz-options{display:grid;gap:9px;margin-top:25px}
+.quiz-option{text-align:left!important;border:1px solid var(--line)!important;background:#fff!important;color:var(--ink)!important;border-radius:14px!important;padding:13px 15px!important}
+.quiz-option:hover{border-color:var(--m)!important}
+.quiz-option.correct{background:#f8edf1!important;border-color:var(--m)!important;color:var(--m)!important}
+.quiz-option.wrong{opacity:.55}
+.quiz-feedback{margin-top:13px!important;color:var(--m)!important;font-weight:600}
+@media(max-width:800px){
+  .video-story{grid-template-columns:1fr}
+  .course,.journey,.video-story{background-size:72px 72px}
+}
+
+/* ===== END-OF-DAY ABOUT POLISH ===== */
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.hero-actions a{font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;text-decoration:none;padding:12px 19px;border-radius:999px;position:relative;overflow:hidden;isolation:isolate}.hero-primary{background:#f3a0bd;color:#260713;border:1px solid #f3a0bd}.hero-secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.68)}.hero-actions a:after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.20);z-index:-1;transform:translateY(102%);transition:transform .35s cubic-bezier(.2,.75,.25,1)}.hero-actions a:hover:after{transform:none}
+/* Cutout sits freely in the hero; no portrait card. */
+.portrait{justify-self:end;width:min(100%,540px);position:relative;filter:drop-shadow(0 28px 32px rgba(10,0,5,.28));isolation:isolate}.portrait img{width:100%!important;height:auto!important;max-height:650px;object-fit:contain!important;object-position:center!important;border-radius:0!important;filter:none!important;display:block;transition:filter .18s ease,transform .18s ease}.portrait:before,.portrait:after{content:"";position:absolute;inset:0;background:url("assets/about-cutout.png") center/contain no-repeat;opacity:0;pointer-events:none;mix-blend-mode:screen}.portrait:hover img{animation:ijFuzz .42s steps(2,end) 1}.portrait:hover:before{opacity:.26;transform:translate(5px,-1px);filter:hue-rotate(300deg) saturate(1.5);clip-path:polygon(0 8%,100% 8%,100% 27%,0 27%,0 48%,100% 48%,100% 63%,0 63%)}.portrait:hover:after{opacity:.18;transform:translate(-5px,2px);filter:hue-rotate(145deg) saturate(1.6);clip-path:polygon(0 31%,100% 31%,100% 42%,0 42%,0 70%,100% 70%,100% 83%,0 83%)}@keyframes ijFuzz{0%{transform:translate(0);filter:none}25%{transform:translate(-2px,1px);filter:contrast(1.08)}50%{transform:translate(3px,-1px);filter:contrast(1.12) saturate(.92)}75%{transform:translate(-1px,0);filter:contrast(1.05)}100%{transform:translate(0);filter:none}}
+@media(prefers-reduced-motion:reduce){.portrait:hover img{animation:none}.portrait:hover:before,.portrait:hover:after{display:none}}
+
+.pending-action{opacity:.55;cursor:not-allowed}.serious-action{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;border:1px solid currentColor;text-decoration:none;margin-right:8px;color:inherit}
+/* Final portrait treatment: preserve the full cutout and add the same subtle fuzzy hover language. */
+.photo{justify-self:end;width:min(100%,560px);position:relative;isolation:isolate;filter:drop-shadow(0 28px 32px rgba(10,0,5,.28))}.photo img{width:100%!important;height:auto!important;max-height:650px!important;object-fit:contain!important;object-position:center!important;border-radius:0!important;display:block!important;transition:filter .18s ease,transform .18s ease}.photo:before,.photo:after{content:"";position:absolute;inset:0;background:url("assets/about-cutout.png") center/contain no-repeat;opacity:0;pointer-events:none;mix-blend-mode:screen}.photo:hover img{animation:ijFuzz .42s steps(2,end) 1}.photo:hover:before{opacity:.24;transform:translate(5px,-1px);filter:hue-rotate(300deg) saturate(1.5);clip-path:polygon(0 8%,100% 8%,100% 27%,0 27%,0 48%,100% 48%,100% 63%,0 63%)}.photo:hover:after{opacity:.16;transform:translate(-5px,2px);filter:hue-rotate(145deg) saturate(1.6);clip-path:polygon(0 31%,100% 31%,100% 42%,0 42%,0 70%,100% 70%,100% 83%,0 83%)}
+@media(max-width:800px){.photo{justify-self:center;width:min(100%,440px)}.serious{padding:72px 20px}.serious h2{font-size:50px}.timeline{grid-template-columns:1fr}.hero-actions{align-items:stretch}.hero-actions a{justify-content:center;text-align:center}}
+
+/* FINAL: longer-version section follows the selected dark theme */
+html[data-theme="dark"] .journey{
+  background-color:#16090f!important;
+  color:#fff!important;
+  background-image:
+    linear-gradient(rgba(243,160,189,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(243,160,189,.045) 1px,transparent 1px)!important;
+}
+html[data-theme="dark"] .journey h2,
+html[data-theme="dark"] .journey .timeline h3,
+html[data-theme="dark"] .journey .timeline strong{color:#fff!important}
+html[data-theme="dark"] .journey .journey-intro,
+html[data-theme="dark"] .journey .timeline p{color:rgba(255,255,255,.72)!important}
+html[data-theme="dark"] .journey .eyebrow,
+html[data-theme="dark"] .journey em,
+html[data-theme="dark"] .journey .timeline b,
+html[data-theme="dark"] .journey .timeline small{color:#f3a0bd!important}
+html[data-theme="dark"] .journey .timeline article{
+  border-top-color:rgba(243,160,189,.72)!important;
+  border-right-color:rgba(255,255,255,.12)!important;
+}

@@ -1,0 +1,1944 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Prata&display=swap');
+:root{--white:#fff;--ink:#121013;--maroon:#5A0B2E;--rose:#F1A0BC;--pale:#FBF5F7;--dark:#16090F;--serif:"Prata",serif;--accent-serif:"Instrument Serif",serif;--sans:"DM Sans",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);color:var(--ink);font-family:var(--sans)}a{color:inherit}.skip{position:fixed;top:-60px;left:15px;z-index:999;background:var(--maroon);color:white;padding:10px}.skip:focus{top:15px}
+.site-nav{position:fixed;z-index:100;top:20px;left:50%;transform:translateX(-50%);height:52px;padding:5px 7px 5px 10px;border-radius:999px;background:rgba(255,255,255,.84);border:1px solid #0000000d;backdrop-filter:blur(15px);display:flex;align-items:center;gap:7px;box-shadow:0 7px 30px #5a0b2e0c}.logo{font-family:var(--serif);text-decoration:none;padding:0 8px}.site-nav nav{display:flex;gap:19px;padding:0 12px}.site-nav nav a,.nav-linkedin{font-size:12px;text-decoration:none}.nav-linkedin{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--pale);font-weight:600}.site-nav button{width:32px;height:32px;border-radius:50%;border:0;background:var(--maroon);color:white;cursor:pointer}
+.hero{height:100vh;min-height:760px;position:relative;overflow:hidden}.ribbon,.theme-veil{position:absolute;inset:0}.ribbon video{width:100%;height:100%;object-fit:cover;filter:saturate(.72) contrast(.92)}.theme-veil{background:rgba(255,255,255,.82)}.hero-inner{position:relative;z-index:5;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px 15vh}.intro-pill{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.75);border:1px solid #5a0b2e16;border-radius:999px;padding:5px 13px 5px 5px;font-size:13px;margin-bottom:22px}.intro-pill span{width:33px;height:33px;border-radius:50%;overflow:hidden}.intro-pill img{width:100%;height:100%;object-fit:cover;object-position:center 33%}.hero h1{font:400 clamp(56px,6.7vw,105px)/.94 var(--serif);letter-spacing:-.045em;margin:0;width:min(95vw,1450px)}.hero h1 span{display:block;white-space:nowrap}.hero h1 em{font-family:var(--accent-serif);font-weight:400;color:var(--maroon);min-width:2.6em;display:inline-block}.role{font-size:14px;color:#655c60;margin:27px 0 21px}.role i{font-style:normal;color:var(--maroon);padding:0 7px}.hero-actions{display:flex;gap:9px}.button{border-radius:999px;padding:12px 17px;text-decoration:none;font-size:11px;font-weight:600;display:flex;gap:22px}.placeholder-button{background:var(--maroon);color:white}.placeholder-button.ghost{background:white;color:var(--maroon);border:1px solid #5a0b2e22}
+.quick-dock{position:absolute;z-index:8;bottom:20px;left:50%;transform:translateX(-50%)}.dock-shell{--dock-extra:0px;width:fit-content;min-width:500px;height:82px;padding:7px 9px;border-radius:27px;background:rgba(255,255,255,.75);border:1px solid #5a0b2e12;backdrop-filter:blur(15px);box-shadow:0 12px 35px #5a0b2e12;display:flex;align-items:center;justify-content:center;gap:7px;transition:width .18s ease-out,padding .18s ease-out}.dock-item{width:64px;height:64px;position:relative;flex:none;transform-origin:center bottom;transition:transform .12s ease-out,margin .12s ease-out}.dock-icon{position:absolute;inset:0;border-radius:18px;overflow:hidden;background:white;border:1px solid #5a0b2e14;box-shadow:0 5px 13px #2b071511}.dock-icon img{width:100%;height:100%;object-fit:cover}.dock-tip{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,6px);opacity:0;white-space:nowrap;background:var(--maroon);color:white;padding:6px 9px;border-radius:999px;font-size:8px;font-weight:600;letter-spacing:.07em;transition:.15s}.dock-item.active .dock-tip{opacity:1;transform:translate(-50%,0)}
+.section-label,.work small,.contact>small,.about-teaser small,.good-copy small,.thinking small{font-size:9px;font-weight:600;letter-spacing:.15em}.ij-effect{padding:110px clamp(20px,6vw,90px);background:white}.section-label{color:var(--maroon);margin-bottom:55px}.effect-stage{max-width:1240px;margin:auto}.bad-copy{min-height:440px;display:flex;align-items:center}.bad-copy p{font-family:Arial,sans-serif;color:#aaa4a7;font-size:clamp(19px,2vw,29px);line-height:1.02;letter-spacing:-.025em;word-spacing:-.08em;margin:0}.good-copy{display:none}.effect-stage.after .bad-copy{display:none}.effect-stage.after .good-copy{display:block}.good-copy header{max-width:1000px;padding:20px 0 65px}.good-copy header h2,.thinking h2{font:400 clamp(45px,6vw,82px)/.98 var(--serif);letter-spacing:-.04em;margin:12px 0 20px}.good-copy header h2 em,.thinking h2 em{font-family:var(--accent-serif);color:var(--maroon)}.good-copy header p{font-size:20px;line-height:1.5;max-width:760px}.discipline-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.discipline-grid article{padding:45px 50px 45px 0}.discipline-grid article+article{border-left:1px solid #ddd;padding-left:50px}.discipline-grid h3{font:400 clamp(30px,3.8vw,50px)/1.04 var(--serif);letter-spacing:-.035em}.discipline-grid p{font-size:17px;line-height:1.55}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:28px}.chips span{background:var(--pale);padding:7px 10px;border-radius:999px;font-size:11px}.short{display:none}.summary .full{display:none}.summary .short{display:block}.experience-way{display:grid;grid-template-columns:1fr .8fr 1fr;gap:30px;align-items:center;padding:30px 0;border-bottom:1px solid #ddd}.experience-way h3{font:400 27px var(--serif);margin:5px 0}.experience-way label{font-size:13px}.audio{display:flex;gap:7px;align-items:center}.audio button{border:1px solid #5a0b2e30;background:white;color:var(--maroon);border-radius:999px;padding:8px 11px}.audio span{font-size:10px}.effect-prompt{margin:35px 0 0 auto;max-width:680px;border:1px solid #5a0b2e2a;border-radius:18px;padding:15px 16px 15px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--pale)}.effect-prompt div{display:grid;gap:4px}.effect-prompt small{font-size:10px;color:#786d71}.effect-prompt button{border:0;border-radius:999px;background:var(--maroon);color:white;padding:13px 16px;font-size:10px;font-weight:600;letter-spacing:.06em}.thinking{max-width:1240px;margin:90px auto 0;padding-top:65px;border-top:1px solid #ddd}.thinking-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:55px}.thinking-grid article{border-top:3px solid var(--maroon);padding-top:18px}.thinking-grid b{color:var(--maroon)}.thinking-grid h3{font:400 25px var(--serif)}.thinking-grid p{line-height:1.55;color:#5d5559}
+.work{padding:120px clamp(20px,5vw,75px) 170px;background:#faf7f8}.work-head{max-width:1320px;margin:0 auto 105px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end}.work-head h2{font:400 clamp(58px,8vw,110px)/.9 var(--serif);letter-spacing:-.05em;margin:18px 0 0}.work-head h2 em{font-family:var(--accent-serif);color:var(--maroon);font-weight:400}.work-head>p{font-size:18px;line-height:1.5;max-width:420px}.work-head>p small{display:block;margin-top:25px;color:var(--maroon)}.project-stack{max-width:1320px;margin:auto}.project{position:sticky;top:calc(25px + (var(--i) - 1)*33px);min-height:min(75vh,690px);margin-bottom:82px;padding:24px;background:#fff;border-radius:28px;box-shadow:0 18px 40px #3c0a2010,9px 11px 0 color-mix(in srgb,var(--accent) 65%,transparent);display:grid;grid-template-columns:.78fr 1.22fr;gap:25px;isolation:isolate}.project-tab{position:absolute;top:-31px;left:calc(20px + (var(--i) - 1)*27px);height:32px;padding:0 15px;border:0;border-radius:13px 13px 0 0;background:var(--accent);color:#171417;font-size:9px;letter-spacing:.08em;display:flex;align-items:center;gap:10px;z-index:-1}.project-tab.leopard{background-color:#d7a2b4;background-image:radial-gradient(ellipse at center,#5a0b2e 0 18%,transparent 20%),radial-gradient(ellipse at center,#171417 0 8%,transparent 10%);background-size:20px 15px,20px 15px;background-position:0 0,2px 2px}.project-copy{padding:30px 18px 30px 24px;display:flex;flex-direction:column}.project-copy>small{color:var(--maroon)}.project-copy h3{font:400 clamp(44px,5vw,70px)/.95 var(--serif);letter-spacing:-.045em;margin:75px 0 23px}.project-copy p{font-size:17px;line-height:1.55;color:#554d51;max-width:470px}.project-copy a{margin-top:auto;align-self:flex-start;background:var(--pale);color:var(--maroon);text-decoration:none;border-radius:999px;padding:12px 15px;font-size:11px;font-weight:600}.project-art{border-radius:20px;background:linear-gradient(135deg,#f6edf1,#ead8df);display:grid;place-items:center;text-align:center;color:#9b828c;font:500 11px/1.4 var(--sans);letter-spacing:.12em}
+.about-teaser{min-height:650px;padding:90px clamp(20px,7vw,105px);background:var(--maroon);color:white;display:grid;grid-template-columns:1.1fr .7fr;gap:60px;align-items:center;position:relative;overflow:hidden}.leopard-strip{position:absolute;right:-30px;top:-30px;width:260px;height:260px;opacity:.14;transform:rotate(12deg);background-color:#f1a0bc;background-image:radial-gradient(ellipse,#16090f 0 18%,transparent 20%),radial-gradient(ellipse,#fff 0 7%,transparent 9%);background-size:35px 27px}.about-teaser h2{font:400 clamp(44px,5.5vw,76px)/1 var(--serif);letter-spacing:-.04em}.about-teaser h2 em{font-family:var(--accent-serif);color:var(--rose)}.about-teaser p{font-size:18px;line-height:1.55;max-width:650px;color:#f0dfe6}.about-teaser a{display:inline-block;margin-top:20px;color:white}.about-teaser img{width:100%;max-height:460px;object-fit:cover;object-position:center 25%;border-radius:30px;filter:saturate(.75)}
+.contact{padding:140px 20px;text-align:center;background:white}.contact h2{font:400 clamp(60px,8vw,115px)/.88 var(--serif);letter-spacing:-.055em;margin:18px auto 30px;max-width:1250px}.contact h2 em{font-family:var(--accent-serif);color:var(--maroon)}.contact p{font-size:18px}.contact-actions{display:flex;justify-content:center;gap:10px;margin-top:35px;flex-wrap:wrap}.contact-actions a{padding:13px 18px;border-radius:999px;background:var(--maroon);color:white;text-decoration:none;font-size:12px}.contact-actions a+ a{background:var(--pale);color:var(--maroon)}
+footer{padding:22px clamp(20px,5vw,70px);border-top:1px solid #eee;display:flex;justify-content:space-between;font-size:10px;color:#777}
+body.dark{background:var(--dark);color:white}body.dark .theme-veil{background:rgba(255,255,255,.14)}body.dark .site-nav{background:rgba(20,8,13,.82);border-color:#fff1}body.dark .nav-linkedin{background:#2b121d}body.dark .site-nav button{background:var(--rose);color:var(--dark)}body.dark .intro-pill{background:#211017cc;border-color:#fff1}body.dark .hero h1 em{color:var(--rose)}body.dark .role{color:#d9c7ce}body.dark .role i{color:var(--rose)}body.dark .placeholder-button{background:var(--rose);color:var(--dark)}body.dark .placeholder-button.ghost{background:#211017cc;color:white;border-color:#fff2}body.dark .dock-shell{background:#211017cc;border-color:#fff1}body.dark .dock-tip{background:var(--rose);color:var(--dark)}body.dark .ij-effect,body.dark .contact{background:#16090f;color:white}body.dark .bad-copy{color:#aaa}body.dark .effect-prompt,body.dark .chips span{background:#241118}body.dark .effect-prompt button,.body.dark .contact-actions a{background:var(--rose);color:var(--dark)}body.dark .discipline-grid,.body.dark .experience-way{border-color:#ffffff20}body.dark .work{background:#1d0d14}body.dark .project{background:#241118;color:white}body.dark .project-copy p{color:#d8c8ce}body.dark .project-art{background:linear-gradient(135deg,#351722,#281018)}body.dark .about-teaser{background:#090609}.cursor{display:none}
+@media(pointer:fine){body{cursor:none}.cursor{display:block;position:fixed;width:17px;height:17px;border:1.5px solid var(--maroon);border-radius:50%;pointer-events:none;z-index:1000;transform:translate(-50%,-50%);transition:width .15s,height .15s,background .15s}.cursor:after{content:"";position:absolute;width:4px;height:4px;border-radius:50%;background:var(--maroon);left:50%;top:50%;transform:translate(-50%,-50%)}.cursor.big{width:38px;height:38px;background:#f1a0bc1c}body.dark .cursor{border-color:var(--rose)}body.dark .cursor:after{background:var(--rose)}}
+@media(max-width:820px){.site-nav{top:12px}.site-nav nav a:first-child,.nav-linkedin{display:none}.site-nav nav{gap:13px;padding:0 6px}.hero{min-height:680px}.hero-inner{padding-bottom:0}.hero h1{font-size:52px;line-height:.95}.hero h1 span{white-space:normal}.quick-dock{display:none}.discipline-grid,.work-head,.about-teaser{grid-template-columns:1fr}.experience-way,.thinking-grid{grid-template-columns:1fr}.discipline-grid article+article{border-left:0;border-top:1px solid #ddd;padding-left:0}.project-stack{display:grid;gap:50px}.project{position:relative;top:auto!important;min-height:0;margin:0;grid-template-columns:1fr;padding:15px}.project-tab{left:18px!important}.project-copy h3{margin:45px 0 20px}.project-copy a{margin-top:28px}.project-art{min-height:360px}.about-teaser img{max-height:400px}.contact h2{font-size:60px}footer{gap:15px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.ribbon video{display:none}.project{position:relative!important;top:auto!important}.cursor{display:none!important}}
+/* ===== BUILD V2 REFINEMENTS ===== */
+
+/* Hero returns to V6 visual language and stays visually consistent in both themes */
+.hero{
+  background:#16090F;
+  color:#fff;
+}
+.hero .theme-veil{background:rgba(22,9,15,.84)!important}
+.hero .intro-pill{
+  background:rgba(36,17,24,.76)!important;
+  border-color:rgba(255,255,255,.08)!important;
+  color:#f5dfe8!important;
+}
+.hero .role{color:#e0cbd4!important}
+.hero .role i,.hero h1 em{color:#F3A0BD!important}
+.hero .placeholder-button{background:#F3A0BD!important;color:#16090F!important}
+.hero .placeholder-button.ghost{background:rgba(36,17,24,.72)!important;color:#fff!important;border-color:#ffffff22!important}
+.hero .dock-shell{background:rgba(31,16,22,.72)!important;border-color:#ffffff12!important}
+.hero .dock-tip{background:#F3A0BD!important;color:#16090F!important}
+
+/* V6 type treatment */
+.hero h1{
+  font-family:"Instrument Serif",serif;
+  font-weight:400;
+  font-size:clamp(64px,7.55vw,122px);
+  line-height:.87;
+  letter-spacing:-.047em;
+}
+.hero h1 em{font-family:"Instrument Serif",serif}
+
+/* Wide single-pill nav inspired by reference */
+.site-nav{
+  width:min(1120px,88vw);
+  height:58px;
+  padding:6px 9px 6px 20px;
+  justify-content:space-between;
+  background:rgba(255,255,255,.91);
+  border:1px solid rgba(22,9,15,.12);
+  box-shadow:none;
+}
+.site-nav .logo{min-width:80px}
+.site-nav nav{position:absolute;left:50%;transform:translateX(-50%);gap:32px}
+.site-nav nav a{font-size:13px}
+.site-nav .nav-linkedin{margin-left:auto;margin-right:4px}
+body.dark .site-nav{
+  background:rgba(17,9,12,.88);
+  border-color:#ffffff18;
+}
+
+/* IJ Effect: intentionally bad, but visually thin/old-web dense rather than bold chaos */
+.bad-copy{min-height:470px;align-items:flex-start;padding-top:50px}
+.bad-copy p{
+  max-width:1120px;
+  font-family:"Times New Roman",serif;
+  font-weight:400;
+  font-size:18px;
+  line-height:1.12;
+  letter-spacing:0;
+  word-spacing:0;
+  color:#aaa5a7;
+}
+
+/* Softer transformed state: grouped cards, no severe ruled layout */
+.discipline-grid{
+  border:0;
+  gap:18px;
+  background:transparent;
+}
+.discipline-grid article,
+.discipline-grid article+article{
+  border:1px solid rgba(90,11,46,.10);
+  padding:34px;
+  border-radius:24px;
+  background:#FCF8FA;
+  box-shadow:0 10px 30px rgba(90,11,46,.035);
+}
+.discipline-grid h3{font-size:clamp(30px,3.2vw,45px)}
+.experience-way{
+  margin-top:18px;
+  padding:26px 30px;
+  border:1px solid rgba(90,11,46,.10);
+  border-radius:24px;
+  background:#fff;
+}
+.thinking{border-top:0}
+.thinking-grid article{
+  border:1px solid rgba(90,11,46,.10);
+  border-top:1px solid rgba(90,11,46,.10);
+  border-radius:20px;
+  padding:24px;
+  background:#FCF8FA;
+}
+body.dark .discipline-grid article,
+body.dark .experience-way,
+body.dark .thinking-grid article{
+  background:#211017;
+  border-color:#ffffff12;
+}
+
+/* Real leopard texture: small signature moments only */
+.project-tab.leopard{
+  background-image:linear-gradient(rgba(90,11,46,.20),rgba(90,11,46,.20)),url("assets/leopard.png");
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  text-shadow:0 1px 5px #0008;
+}
+.leopard-strip{
+  background-image:linear-gradient(rgba(90,11,46,.25),rgba(90,11,46,.25)),url("assets/leopard.png");
+  background-size:cover;
+  background-position:center;
+  opacity:.38;
+  width:230px;height:230px;
+  border-radius:50%;
+  right:-55px;top:-55px;
+}
+
+/* About teaser hierarchy */
+.about-teaser h2{
+  font-size:clamp(55px,6.5vw,92px);
+  line-height:.9;
+  margin:0 0 28px;
+  text-transform:none;
+}
+.about-teaser h2 em{font-family:"Instrument Serif",serif;font-weight:400}
+.about-teaser p{max-width:570px}
+.about-teaser a{
+  display:inline-flex;
+  gap:25px;
+  align-items:center;
+  padding:12px 16px;
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;
+  text-decoration:none;
+}
+
+/* Cursor automatically flips on dark surfaces via JS class */
+.cursor.on-dark{
+  border-color:#fff!important;
+  background:rgba(255,255,255,.06);
+}
+.cursor.on-dark:after{background:#fff!important}
+
+/* Scroll-drag / inertia targets */
+.drag-item{will-change:transform}
+
+/* Dock closer at rest; smooth breathing on interaction */
+.dock-shell{
+  gap:3px;
+  padding-left:7px;
+  padding-right:7px;
+  transition:padding .28s cubic-bezier(.2,.8,.2,1),gap .28s cubic-bezier(.2,.8,.2,1);
+}
+.dock-item{
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),margin .22s cubic-bezier(.2,.8,.2,1);
+}
+@media(max-width:820px){
+ .site-nav{width:94vw;height:52px;padding-left:12px}
+ .site-nav .logo{min-width:auto}
+ .site-nav nav{position:static;transform:none}
+}
+
+/* ===== BUILD V3: LIQUID GLASS + IJ EFFECT ===== */
+
+/* Liquid-glass navbar: same material in both modes */
+.site-nav{
+  background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.08))!important;
+  border:1px solid rgba(255,255,255,.34)!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.48),
+    inset 0 -1px 0 rgba(255,255,255,.08),
+    0 10px 35px rgba(0,0,0,.10)!important;
+  backdrop-filter:blur(22px) saturate(145%);
+  -webkit-backdrop-filter:blur(22px) saturate(145%);
+  color:#fff;
+}
+.site-nav::before{
+  content:"";
+  position:absolute;
+  inset:1px;
+  border-radius:inherit;
+  pointer-events:none;
+  background:linear-gradient(110deg,rgba(255,255,255,.13),transparent 30%,transparent 70%,rgba(255,255,255,.08));
+}
+.site-nav .nav-linkedin{
+  background:rgba(255,255,255,.10)!important;
+  border:1px solid rgba(255,255,255,.15);
+}
+.site-nav button{
+  background:rgba(255,255,255,.13)!important;
+  border:1px solid rgba(255,255,255,.20);
+  color:#fff!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25);
+}
+body.dark .site-nav{color:#fff}
+body:not(.dark) .site-nav{color:#fff}
+
+/* Restore changing-word underline */
+.hero h1 em{
+  position:relative;
+  z-index:1;
+}
+.hero h1 em::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:2%;
+  right:0;
+  bottom:-4px;
+  height:9px;
+  border-radius:50%;
+  background:#F3A0BD;
+  opacity:.28;
+  transform:rotate(-1deg);
+}
+
+/* Liquid-glass button language — provisional until final button lock */
+.hero .button,
+.contact-actions a,
+.about-teaser a{
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.28)!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.07))!important;
+  color:#fff!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.30),
+    0 10px 24px rgba(0,0,0,.10);
+  backdrop-filter:blur(15px) saturate(135%);
+  -webkit-backdrop-filter:blur(15px) saturate(135%);
+}
+.hero .button::after,
+.contact-actions a::after,
+.about-teaser a::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.17) 45%,transparent 70%);
+  transform:translateX(-110%);
+  transition:transform .45s ease;
+}
+.hero .button:hover::after,
+.contact-actions a:hover::after,
+.about-teaser a:hover::after{transform:translateX(110%)}
+
+/* Wikipedia-ish bad state: long, dense, low-hierarchy and unpleasant */
+.bad-copy{
+  min-height:610px;
+  padding:34px 0 18px;
+  align-items:flex-start;
+}
+.bad-copy p{
+  columns:1;
+  max-width:1180px;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:15px;
+  line-height:1.33;
+  font-weight:400;
+  letter-spacing:0;
+  word-spacing:0;
+  color:#4d494b;
+  text-align:left;
+}
+body.dark .bad-copy p{color:#b6afb2}
+
+/* Softer transformed cards in light mode */
+.good-copy header p{color:#554e51}
+.discipline-grid article{
+  background:#fff;
+  border-color:rgba(90,11,46,.09);
+  box-shadow:0 16px 45px rgba(90,11,46,.045);
+}
+.experience-way{
+  background:#FBF7F9;
+  border-color:rgba(90,11,46,.09);
+}
+.thinking-grid article{
+  background:#FBF7F9;
+  border-color:rgba(90,11,46,.09);
+}
+
+/* Dark mode transformed state gets a coherent near-black/rose system */
+body.dark .ij-effect{background:#12090D}
+body.dark .good-copy header p,
+body.dark .discipline-grid p,
+body.dark .thinking-grid p{color:#d9cbd1}
+body.dark .discipline-grid article,
+body.dark .experience-way,
+body.dark .thinking-grid article,
+body.dark .effect-prompt{
+  background:#1D0E14;
+  border-color:rgba(243,160,189,.14);
+  box-shadow:none;
+}
+body.dark .chips span{
+  background:#2A121D;
+  color:#f6e8ee;
+}
+body.dark .audio button{
+  background:#2A121D;
+  border-color:rgba(243,160,189,.22);
+  color:#F3A0BD;
+}
+body.dark .effect-prompt button{
+  background:#F3A0BD;
+  color:#16090F;
+}
+body.dark .section-label,
+body.dark .good-copy small,
+body.dark .thinking small,
+body.dark .thinking-grid b{color:#F3A0BD}
+
+/* Glass controls on light sections: pale glass rather than solid pills */
+body:not(.dark) .contact-actions a{
+  color:#5A0B2E!important;
+  border-color:rgba(90,11,46,.13)!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(246,229,236,.45))!important;
+  box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(90,11,46,.08);
+}
+
+/* =========================================================
+   CLEAN BUILD V4 — CONSISTENCY / ACCESSIBILITY OVERRIDES
+   ========================================================= */
+:root{
+  --bg:#FFFFFF;
+  --surface:#FFFFFF;
+  --surface-soft:#F8F3F5;
+  --text:#171417;
+  --text-muted:#625A5E;
+  --brand:#5A0B2E;
+  --brand-hover:#71143C;
+  --rose:#F3A0BD;
+  --border:#D8CDD2;
+  --dark:#16090F;
+  --dark-surface:#211017;
+  --dark-soft:#2A141E;
+  --dark-text:#FFF8FA;
+  --dark-muted:#D9CBD1;
+  --focus:#F3A0BD;
+  --font-display:"Instrument Serif",Georgia,serif;
+  --font-body:"DM Sans",Arial,sans-serif;
+}
+
+/* One coherent type system */
+body{font-family:var(--font-body);background:var(--bg);color:var(--text)}
+.hero h1,.good-copy header h2,.discipline-grid h3,.thinking h2,.thinking-grid h3,
+.work-head h2,.project-copy h3,.about-teaser h2,.contact h2{
+  font-family:var(--font-display)!important;
+  font-weight:400!important;
+}
+.hero h1 em,.good-copy h2 em,.work-head h2 em,.about-teaser h2 em,.contact h2 em{
+  font-family:var(--font-display)!important;
+  font-style:italic;
+}
+
+/* Navbar: dark, readable, simple */
+.site-nav,
+body.dark .site-nav{
+  width:min(1120px,90vw);
+  height:58px;
+  padding:6px 10px 6px 18px;
+  background:rgba(18,16,19,.94)!important;
+  border:1px solid rgba(255,255,255,.20)!important;
+  color:#FFFFFF!important;
+  box-shadow:0 10px 28px rgba(0,0,0,.16)!important;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.site-nav::before{display:none!important}
+.site-nav a,.site-nav nav a,.site-nav .logo{color:#FFFFFF!important}
+.site-nav nav a{font-family:var(--font-body);font-weight:500}
+.site-nav nav a:hover,.site-nav nav a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.site-nav .nav-linkedin{
+  background:#2B272A!important;
+  color:#fff!important;
+  border:1px solid rgba(255,255,255,.16)!important;
+}
+.site-nav button{
+  background:#FFFFFF!important;
+  color:#171417!important;
+  border:1px solid #FFFFFF!important;
+}
+.site-nav button:hover{background:#F1E9ED!important}
+
+/* Hero remains the locked V6 dark visual in both themes */
+.hero{background:#16090F;color:#fff}
+.hero .theme-veil,body.dark .hero .theme-veil{background:rgba(22,9,15,.84)!important}
+.hero .intro-pill{background:#211017e8!important;color:#fff!important;border:1px solid #ffffff20!important}
+.hero .role{color:#E8DDE2!important}
+.hero .role i,.hero h1 em{color:#F3A0BD!important}
+.hero h1 em::after{display:block!important;background:#F3A0BD!important;opacity:.30!important}
+.hero .dock-shell{background:#211017ed!important;border:1px solid #ffffff18!important}
+.hero .dock-tip{background:#fff!important;color:#171417!important}
+
+/* Buttons: normal solid primary + clean outlined secondary */
+.button,.hero .button,.contact-actions a,.about-cta,.project-cta,.contact-disabled{
+  font-family:var(--font-body);
+  font-size:12px;
+  font-weight:600;
+  line-height:1;
+  border-radius:999px;
+  padding:13px 18px;
+  text-decoration:none;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  overflow:visible;
+}
+.button::after,.hero .button::after,.contact-actions a::after,.about-teaser a::after{display:none!important}
+.hero .primary,.hero .placeholder-button{
+  background:#F3A0BD!important;
+  color:#16090F!important;
+  border:1px solid #F3A0BD!important;
+}
+.hero .secondary,.hero .placeholder-button.ghost{
+  background:transparent!important;
+  color:#FFFFFF!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+}
+.hero .button:hover{transform:translateY(-1px)}
+.hero .primary:hover{background:#FFB4CD!important;border-color:#FFB4CD!important}
+.hero .secondary:hover{background:#ffffff10!important}
+
+/* Global accessible focus */
+a:focus-visible,button:focus-visible,input:focus-visible,.project-tab:focus-visible{
+  outline:3px solid var(--focus)!important;
+  outline-offset:4px!important;
+}
+.disabled-link{opacity:.58}
+.disabled-link:focus-visible{opacity:1}
+
+/* IJ Effect — strong readability rules */
+.ij-effect{background:#fff;color:#171417}
+.bad-copy p{
+  font-family:Arial,Helvetica,sans-serif!important;
+  font-size:14.5px!important;
+  line-height:1.25!important;
+  font-weight:400!important;
+  color:#4B4648!important;
+  max-width:1180px!important;
+}
+.effect-prompt{
+  background:#F8F3F5!important;
+  color:#171417!important;
+  border:1px solid #D8CDD2!important;
+}
+.effect-prompt small{color:#625A5E!important}
+.effect-prompt button{
+  background:#5A0B2E!important;
+  color:#fff!important;
+  border:1px solid #5A0B2E!important;
+}
+.good-copy header p,.discipline-grid p,.thinking-grid p{color:#514A4D!important}
+.discipline-grid article,.experience-way,.thinking-grid article{
+  background:#FFFFFF!important;
+  color:#171417!important;
+  border:1px solid #D8CDD2!important;
+  box-shadow:none!important;
+}
+.chips span{background:#F4ECEF!important;color:#3B3236!important}
+.audio button{
+  background:#fff!important;color:#5A0B2E!important;border:1px solid #BFA9B2!important;
+}
+
+/* Dark IJ Effect: light text on genuinely dark surfaces */
+body.dark .ij-effect{background:#12090D!important;color:#FFF8FA!important}
+body.dark .bad-copy p{color:#D7CCD1!important}
+body.dark .effect-prompt,
+body.dark .discipline-grid article,
+body.dark .experience-way,
+body.dark .thinking-grid article{
+  background:#211017!important;
+  color:#FFF8FA!important;
+  border-color:#563143!important;
+}
+body.dark .effect-prompt small,
+body.dark .good-copy header p,
+body.dark .discipline-grid p,
+body.dark .thinking-grid p{color:#D9CBD1!important}
+body.dark .chips span{background:#351A26!important;color:#FFF8FA!important}
+body.dark .audio button{background:#2A141E!important;color:#F3A0BD!important;border-color:#704158!important}
+body.dark .effect-prompt button{background:#F3A0BD!important;color:#16090F!important;border-color:#F3A0BD!important}
+
+/* Work */
+.work{background:#F8F5F6;color:#171417}
+.project{background:#fff;color:#171417;border:1px solid #E6DDE1}
+.project-copy p{color:#554D51!important}
+.project-cta{
+  margin-top:auto;align-self:flex-start;
+  display:inline-block;background:#5A0B2E;color:#fff;
+}
+.project-art{color:#76676D!important}
+body.dark .work{background:#12090D!important;color:#FFF8FA!important}
+body.dark .project{background:#211017!important;color:#FFF8FA!important;border-color:#4C2A39}
+body.dark .project-copy p{color:#D9CBD1!important}
+body.dark .project-cta{background:#F3A0BD;color:#16090F}
+body.dark .project-art{color:#D7C6CE!important}
+
+/* About */
+.about-teaser{background:#5A0B2E;color:#fff}
+.about-teaser p{color:#F1E5EA!important}
+.about-cta{
+  display:inline-block;margin-top:20px;
+  background:#fff;color:#5A0B2E;border:1px solid #fff;
+}
+body.dark .about-teaser{background:#090609!important;color:#fff}
+body.dark .about-cta{background:#F3A0BD;color:#16090F;border-color:#F3A0BD}
+
+/* Contact */
+.contact{background:#fff;color:#171417}
+.contact p{color:#514A4D}
+.contact-actions a{
+  background:#5A0B2E!important;color:#fff!important;border:1px solid #5A0B2E!important;
+}
+.contact-actions a+ a{
+  background:#fff!important;color:#5A0B2E!important;border:1px solid #5A0B2E!important;
+}
+.contact-disabled{
+  display:inline-block;background:#F1EAED;color:#776B70;border:1px solid #D8CDD2;
+}
+body.dark .contact{background:#12090D!important;color:#FFF8FA!important}
+body.dark .contact p{color:#D9CBD1}
+body.dark .contact-actions a{background:#F3A0BD!important;color:#16090F!important;border-color:#F3A0BD!important}
+body.dark .contact-actions a+ a{background:transparent!important;color:#FFF8FA!important;border-color:#D9CBD1!important}
+body.dark .contact-disabled{background:#241219;color:#9E8C94;border-color:#4A2937}
+
+/* Footer */
+footer{background:#fff;color:#625A5E;border-color:#E4DCE0}
+footer a{color:#5A0B2E}
+body.dark footer{background:#12090D;color:#D9CBD1;border-color:#3A202B}
+body.dark footer a{color:#F3A0BD}
+
+/* Cursor contrast */
+.cursor{border-color:#5A0B2E!important}
+.cursor:after{background:#5A0B2E!important}
+.cursor.on-dark{border-color:#fff!important;background:rgba(255,255,255,.06)!important}
+.cursor.on-dark:after{background:#fff!important}
+
+/* Mobile nav usability */
+@media(max-width:820px){
+ .site-nav{width:94vw!important;padding:5px 8px 5px 12px!important}
+ .site-nav nav{gap:14px!important}
+ .site-nav nav a{font-size:11px!important}
+ .hero-actions{flex-wrap:wrap;justify-content:center}
+ .bad-copy p{font-size:14px!important}
+}
+@media(max-width:520px){
+ .site-nav nav a:nth-child(4){display:none}
+ .site-nav .logo{padding:0 3px}
+}
+
+/* V5 refinement */
+body{font-family:"Trebuchet MS",Arial,sans-serif!important}
+
+.site-nav,body.dark .site-nav{background:rgba(58,7,30,.96)!important;border-color:rgba(255,255,255,.18)!important;color:#fff!important}
+.site-nav a,.site-nav nav a,.site-nav .logo{color:#fff!important}
+
+.button,.contact-actions a,.about-cta,.project-cta,.contact-disabled,.effect-prompt button{min-width:170px;padding:14px 26px!important;font-size:15px!important;text-align:center;justify-content:center}
+.project-cta{display:inline-block}
+
+.discipline-grid article>small{display:block;font-size:16px!important;letter-spacing:.06em!important;font-weight:700!important;color:#5A0B2E!important;margin-bottom:13px}
+.discipline-grid h3{font-family:"Trebuchet MS",Arial,sans-serif!important;font-size:17px!important;font-weight:600!important;letter-spacing:0!important;margin:0 0 20px!important;color:#4f464a}
+body.dark .discipline-grid article>small{color:#F3A0BD!important}
+body.dark .discipline-grid h3{color:#F2E7EB!important}
+
+.experience-way{display:none!important}
+.lens-tools{display:flex;gap:9px;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid #eadfe4}
+.lens-tools button{border:1px solid #bca7b0;background:#fff;color:#5A0B2E;border-radius:999px;padding:9px 14px;font:600 13px "Trebuchet MS",Arial,sans-serif}
+.lens-tools button:hover{background:#f7eef2}
+body.dark .lens-tools{border-color:#4d2b39}
+body.dark .lens-tools button{background:#2A141E;color:#F3A0BD;border-color:#704158}
+
+@media(pointer:fine){.cursor.text-hover{width:54px!important;height:54px!important;background:rgba(90,11,46,.055)!important;backdrop-filter:none!important}.cursor.on-dark.text-hover{background:rgba(255,255,255,.055)!important}}
+
+.project-tab{color:#171417!important}
+.project:nth-child(6) .project-tab,.project-tab[style*="#5A0B2E"]{color:#fff!important}
+
+.contact{position:relative;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(90,11,46,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(90,11,46,.035) 1px,transparent 1px),repeating-linear-gradient(135deg,transparent 0 17px,rgba(90,11,46,.018) 18px 19px);background-size:24px 24px,24px 24px,auto;opacity:.85}
+body.dark .contact::before{background-image:linear-gradient(rgba(243,160,189,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(243,160,189,.045) 1px,transparent 1px),repeating-linear-gradient(135deg,transparent 0 17px,rgba(243,160,189,.018) 18px 19px)}
+
+/* ===== V6 REGRESSION FIXES — DO NOT REDESIGN ===== */
+
+/* Trebuchet is the UI/body language everywhere except editorial display type */
+html,body,
+.site-nav,.site-nav a,.site-nav button,
+button,.button,input,label,
+.project-tab,.project-cta,.about-cta,.contact-disabled,
+.contact-actions a,.dock-tip,.dock-item,
+.effect-prompt,.effect-prompt button,.audio button,
+.lenscontrols button,.chips,.section-label,
+.project-copy,.role,.intro-pill,footer{
+  font-family:"Trebuchet MS",Trebuchet,Arial,sans-serif!important;
+}
+
+/* Leopard tabs: guaranteed readable */
+.project-tab.leopard,
+body.dark .project-tab.leopard{
+  color:#FFFFFF!important;
+  text-shadow:0 1px 4px rgba(0,0,0,.75)!important;
+  font-weight:700!important;
+}
+.project-tab.leopard b{color:#FFFFFF!important}
+
+/* Cursor restored and kept above every layer */
+@media(pointer:fine){
+  html,body,body *{cursor:none!important}
+  .cursor{
+    display:block!important;
+    position:fixed!important;
+    left:0;top:0;
+    width:18px!important;height:18px!important;
+    border:1.5px solid #5A0B2E!important;
+    border-radius:50%!important;
+    background:rgba(90,11,46,.025)!important;
+    pointer-events:none!important;
+    z-index:2147483647!important;
+    transform:translate(-50%,-50%)!important;
+    opacity:1!important;
+    visibility:visible!important;
+    mix-blend-mode:normal!important;
+    transition:width .14s ease,height .14s ease,background .14s ease,border-color .14s ease!important;
+  }
+  .cursor::after{
+    content:""!important;
+    position:absolute!important;
+    width:4px!important;height:4px!important;
+    left:50%!important;top:50%!important;
+    transform:translate(-50%,-50%)!important;
+    border-radius:50%!important;
+    background:#5A0B2E!important;
+  }
+  .cursor.big{
+    width:46px!important;height:46px!important;
+    background:rgba(90,11,46,.055)!important;
+  }
+  .cursor.text-hover{
+    width:58px!important;height:58px!important;
+    background:rgba(90,11,46,.045)!important;
+  }
+  .cursor.on-dark{
+    border-color:#FFFFFF!important;
+    background:rgba(255,255,255,.045)!important;
+  }
+  .cursor.on-dark::after{background:#FFFFFF!important}
+}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){
+  .cursor{display:none!important}
+  html,body,body *{cursor:auto!important}
+}
+
+/* Ribbon animation is controlled by JS; keep visual layer smooth */
+.ribbon video{
+  will-change:auto;
+  transform:translateZ(0);
+  backface-visibility:hidden;
+}
+
+/* ===== V7 MOTION POLISH ONLY ===== */
+
+/* Greeting typing */
+.typed-greeting{display:inline-block;min-width:92px}
+.typing-caret{
+  display:inline-block;
+  width:1px;
+  height:1.05em;
+  margin-left:2px;
+  vertical-align:-.12em;
+  background:currentColor;
+  opacity:0;
+}
+.typing-caret.typing{opacity:1;animation:ijCaret .62s steps(1,end) infinite}
+@keyframes ijCaret{50%{opacity:0}}
+
+/* Hero entrance: initial state only while JS has motion enabled */
+.motion-ready .hero-reveal{
+  opacity:0;
+  transform:translateY(17px);
+}
+.motion-ready .hero-reveal.hero-visible{
+  opacity:1;
+  transform:translateY(0);
+  transition:
+    opacity .58s cubic-bezier(.2,.75,.25,1),
+    transform .68s cubic-bezier(.2,.75,.25,1);
+}
+.motion-ready .hero-dock{transform:translate(-50%,14px)}
+.motion-ready .hero-dock.hero-visible{transform:translate(-50%,0)}
+
+/* Reusable scroll reveal */
+.motion-ready .reveal-up{
+  opacity:0;
+  transform:translateY(22px);
+}
+.motion-ready .reveal-up.in-view{
+  opacity:1;
+  transform:translateY(0);
+  transition:
+    opacity .62s cubic-bezier(.2,.75,.25,1),
+    transform .72s cubic-bezier(.2,.75,.25,1);
+}
+.motion-ready .reveal-slow.in-view{transition-duration:.85s}
+
+/* IJ Effect transformed cards stagger after transformation */
+.motion-ready .effect-stage.after .discipline-grid article{
+  animation:ijCardIn .55s cubic-bezier(.2,.75,.25,1) both;
+}
+.motion-ready .effect-stage.after .discipline-grid article:nth-child(2){animation-delay:.10s}
+.motion-ready .thinking:not([hidden]) .thinking-grid article{
+  animation:ijCardIn .52s cubic-bezier(.2,.75,.25,1) both;
+}
+.motion-ready .thinking:not([hidden]) .thinking-grid article:nth-child(2){animation-delay:.08s}
+.motion-ready .thinking:not([hidden]) .thinking-grid article:nth-child(3){animation-delay:.16s}
+@keyframes ijCardIn{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Contact line-by-line reveal */
+.contact-motion{position:relative}
+.motion-ready .contact-motion > *{
+  opacity:0;
+  transform:translateY(18px);
+}
+.motion-ready .contact-motion.in-view > *{
+  opacity:1;
+  transform:translateY(0);
+  transition:opacity .55s ease,transform .65s cubic-bezier(.2,.75,.25,1);
+}
+.motion-ready .contact-motion.in-view > *:nth-child(2){transition-delay:.08s}
+.motion-ready .contact-motion.in-view > *:nth-child(3){transition-delay:.16s}
+.motion-ready .contact-motion.in-view > *:nth-child(4){transition-delay:.24s}
+
+/* Do not animate the sticky project cards themselves; their stack is the motion. */
+@media(prefers-reduced-motion:reduce){
+  .typed-greeting{min-width:0}
+  .typing-caret{display:none!important}
+  .hero-reveal,.reveal-up,.contact-motion>*{
+    opacity:1!important;
+    transform:none!important;
+    animation:none!important;
+    transition:none!important;
+  }
+}
+
+/* ===== V8 NEW-DAY FIXES ===== */
+/* Navbar blends into hero, then becomes slightly lighter/translucent on scroll. */
+.site-nav,body.dark .site-nav{
+  background:rgba(22,9,15,.94)!important;
+  border-color:rgba(255,255,255,.16)!important;
+  box-shadow:0 8px 26px rgba(0,0,0,.14)!important;
+  transition:background .25s ease,border-color .25s ease,box-shadow .25s ease!important;
+}
+.site-nav.scrolled,body.dark .site-nav.scrolled{
+  background:rgba(35,12,23,.82)!important;
+  border-color:rgba(255,255,255,.20)!important;
+  box-shadow:0 10px 30px rgba(0,0,0,.16)!important;
+  backdrop-filter:blur(12px)!important;
+  -webkit-backdrop-filter:blur(12px)!important;
+}
+
+/* Cursor: one definitive implementation. */
+@media(pointer:fine){
+  html,body,body *{cursor:none!important}
+  .cursor{
+    display:block!important;position:fixed!important;left:0;top:0;
+    width:18px!important;height:18px!important;border:1.5px solid #5A0B2E!important;
+    border-radius:50%!important;background:rgba(90,11,46,.03)!important;
+    pointer-events:none!important;z-index:2147483647!important;
+    transform:translate(-50%,-50%)!important;opacity:1!important;visibility:visible!important;
+    transition:width .14s ease,height .14s ease,background .14s ease,border-color .14s ease!important;
+  }
+  .cursor::after{content:""!important;position:absolute!important;width:4px!important;height:4px!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;border-radius:50%!important;background:#5A0B2E!important}
+  .cursor.big{width:44px!important;height:44px!important;background:rgba(90,11,46,.05)!important}
+  .cursor.text-hover{width:58px!important;height:58px!important;background:rgba(90,11,46,.045)!important}
+  .cursor.on-dark{border-color:#fff!important;background:rgba(255,255,255,.045)!important}
+  .cursor.on-dark::after{background:#fff!important}
+}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){.cursor{display:none!important}html,body,body *{cursor:auto!important}}
+
+/* Sticky work stack starts below navbar; cards share one top so the full active card remains framed. */
+.project-stack{scroll-margin-top:104px}
+.project{
+  top:104px!important;
+  min-height:min(72vh,650px)!important;
+  max-height:calc(100vh - 126px);
+  scroll-margin-top:104px;
+}
+.project-tab{z-index:3!important}
+.project:nth-child(6) .project-tab{color:#fff!important}
+.project:nth-child(6) .project-tab b{color:#fff!important}
+
+/* About: no accidental leopard patch. */
+.leopard-strip{display:none!important}
+
+/* Contact hierarchy: Book a call is primary; Email/LinkedIn are matching secondary controls. */
+.contact-actions{align-items:center}
+.contact-disabled,.contact-actions a{
+  min-width:170px!important;padding:14px 26px!important;border-radius:999px!important;
+  font:600 15px/1 "Trebuchet MS",Trebuchet,Arial,sans-serif!important;
+  text-align:center!important;text-decoration:none!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;
+}
+.contact-disabled{background:#5A0B2E!important;color:#fff!important;border:1px solid #5A0B2E!important;opacity:1!important}
+.contact-actions a{background:#fff!important;color:#5A0B2E!important;border:1px solid #5A0B2E!important}
+body.dark .contact-disabled{background:#F3A0BD!important;color:#16090F!important;border-color:#F3A0BD!important}
+body.dark .contact-actions a{background:transparent!important;color:#fff!important;border-color:#D9CBD1!important}
+
+/* Greeting must have room while typing. */
+.typed-greeting{display:inline-block!important;min-width:96px!important;color:inherit!important}
+
+@media(max-width:820px){
+  .project{max-height:none!important;top:auto!important;min-height:0!important}
+}
+
+/* ===== FINAL HOMEPAGE RELEASE-CANDIDATE OVERRIDES ===== */
+/* Hero greeting: portrait + typed text remain visually centered in the pill. */
+.intro-pill{
+  min-height:46px!important;
+  padding:5px 15px 5px 6px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  line-height:1!important;
+}
+.intro-pill>span:first-child{width:34px!important;height:34px!important;flex:0 0 34px!important;display:block!important}
+.intro-pill>span:first-child img{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:50%!important;display:block!important}
+.typed-greeting{min-width:104px!important;min-height:34px!important;display:inline-flex!important;align-items:center!important;line-height:34px!important;white-space:nowrap!important}
+.typing-caret{align-self:center!important}
+
+/* Compact, obvious IJ action. */
+.effect-prompt button{min-width:112px!important;width:auto!important;white-space:nowrap!important}
+
+/* Per-lens controls are part of each card, not a separate toolbar. */
+.discipline-grid .short{display:none}
+.discipline-grid article.is-short .full{display:none!important}
+.discipline-grid article.is-short .short{display:block!important}
+.lens-tools{display:flex!important;flex-wrap:wrap;gap:9px;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid #eadfe4}
+.lens-tools button{min-width:92px!important;padding:9px 14px!important;border:1px solid #bca7b0!important;background:#fff!important;color:#5A0B2E!important;border-radius:999px!important;font:600 13px/1 "Trebuchet MS",Trebuchet,Arial,sans-serif!important}
+.lens-tools button:hover{background:#f7eef2!important}
+.lens-status{font-size:11px;color:#75686e;margin-left:2px}
+body.dark .lens-tools{border-color:#4d2b39}
+body.dark .lens-tools button{background:#2A141E!important;color:#F3A0BD!important;border-color:#704158!important}
+body.dark .lens-status{color:#D9CBD1}
+
+/* Work cards now show the real project covers. */
+.project-art{overflow:hidden!important;padding:0!important;background:#ede6e9!important;min-height:0!important}
+.project-art img{width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;object-position:center!important;border-radius:inherit!important}
+/* Preserve the art-directed frame and surface in each supplied cover; no recolouring. */
+#p1 img,#p2 img,#p3 img,#p4 img,#p5 img,#p6 img,#p7 img{object-fit:cover!important}
+body.dark .project-art{background:#16090F!important}
+
+/* Dark-mode Work cues and category labels use rose, never low-contrast maroon. */
+body.dark .work-head>p{color:#E7D9DF!important}
+body.dark .work-head>p small,
+body.dark .project-copy>small{color:#F3A0BD!important}
+
+/* Tabs: normal light tabs use dark text; dark-maroon and leopard tabs use white. */
+.project-tab{color:#171417!important}
+.project-tab b{color:inherit!important}
+.project:nth-child(6) .project-tab,
+.project:nth-child(6) .project-tab b,
+.project-tab.leopard,
+.project-tab.leopard b{color:#FFFFFF!important}
+.project-tab.leopard{background-image:linear-gradient(rgba(90,11,46,.18),rgba(90,11,46,.18)),url("assets/leopard.png")!important;background-size:cover!important;background-position:center!important;text-shadow:0 1px 4px rgba(0,0,0,.78)!important}
+
+/* About: leopard is a full-surface texture under a maroon veil, not a stray patch. */
+.about-teaser{isolation:isolate;background:#5A0B2E!important}
+.about-teaser::before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/leopard.png") center/420px auto repeat;opacity:.28;filter:saturate(.72) contrast(1.04)}
+.about-teaser::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(90,11,46,.86)}
+body.dark .about-teaser::after{background:rgba(9,6,9,.82)}
+.about-visual{position:relative;z-index:1;min-width:0}
+.about-visual img{width:100%;max-height:460px;object-fit:cover;object-position:center 25%;border-radius:30px;filter:saturate(.78);display:block}
+
+/* Cursor can become an instruction only where the deliberately bad wall needs a cue. */
+@media(pointer:fine){
+  .cursor.click-hint{width:76px!important;height:76px!important;background:rgba(90,11,46,.10)!important}
+  .cursor.on-dark.click-hint{background:rgba(255,255,255,.10)!important}
+  .cursor-label{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:700 8px/1 "Trebuchet MS",Trebuchet,Arial,sans-serif;letter-spacing:.055em;white-space:nowrap;color:#5A0B2E;opacity:0}
+  .cursor.click-hint::after{opacity:0}
+  .cursor.click-hint .cursor-label{opacity:1}
+  .cursor.on-dark .cursor-label{color:#fff}
+}
+
+/* Slow, restrained section motion. */
+.motion-ready .section-label,.motion-ready .work-head,.motion-ready .about-copy,.motion-ready .about-visual,.motion-ready .contact-motion{will-change:transform,opacity}
+
+@media(max-width:820px){
+  .project-art{aspect-ratio:16/10;min-height:0!important}
+  .about-visual img{max-height:400px}
+}
+
+/* ===== FINAL MOBILE NAV + ALIGNMENT ===== */
+.nav-actions{display:flex;align-items:center;gap:7px}
+.menu-toggle{display:none!important;width:42px!important;height:42px!important;border-radius:50%!important;padding:0!important;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-toggle span{display:block;width:17px;height:1.5px;background:currentColor;border-radius:99px}
+.mobile-menu,.mobile-menu-backdrop{display:none}
+
+/* Greeting: centre the complete image + text group, not only vertically */
+.intro-pill{
+  display:inline-grid!important;
+  grid-template-columns:34px auto!important;
+  align-items:center!important;
+  justify-content:center!important;
+  justify-items:start!important;
+  column-gap:9px!important;
+  padding:5px 14px 5px 5px!important;
+  min-height:44px!important;
+  line-height:1!important;
+}
+.intro-pill>span:first-child{width:34px!important;height:34px!important;margin:0!important}
+.typed-greeting{display:flex!important;align-items:center!important;justify-content:flex-start!important;height:34px!important;line-height:1!important;margin:0!important;padding:0!important}
+
+/* Footer ready for booking + social destinations */
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.footer-identity{display:flex;gap:18px;flex-wrap:wrap}
+.footer-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-links a{font-weight:600;text-decoration:none}
+.pending-link{opacity:.48;cursor:not-allowed;font-weight:600}
+
+@media(max-width:720px){
+  .site-nav{height:58px!important;padding:6px 8px 6px 16px!important}
+  .desktop-nav,.desktop-linkedin{display:none!important}
+  .menu-toggle{display:flex!important}
+  .nav-actions{margin-left:auto}
+  .mobile-menu-backdrop{
+    display:block;
+    position:fixed;inset:0;z-index:9997;
+    background:rgba(8,4,6,.48);
+    opacity:0;transition:opacity .28s ease;
+  }
+  .mobile-menu-backdrop.open{opacity:1}
+  .mobile-menu{
+    display:flex;flex-direction:column;
+    position:fixed;z-index:9998;
+    top:0;right:0;height:100dvh;width:min(84vw,360px);
+    padding:24px;
+    background:#16090F;color:#fff;
+    transform:translateX(102%);
+    transition:transform .34s cubic-bezier(.2,.75,.25,1);
+    box-shadow:-20px 0 60px rgba(0,0,0,.24);
+  }
+  .mobile-menu.open{transform:translateX(0)}
+  .mobile-menu-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.16em;color:#F3A0BD}
+  .mobile-menu-head button{width:42px;height:42px;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:transparent;color:#fff;font-size:25px;line-height:1}
+  .mobile-menu nav{display:flex;flex-direction:column;margin-top:52px}
+  .mobile-menu nav a{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-family:"Trebuchet MS",Arial,sans-serif;font-size:26px;color:#fff;text-decoration:none}
+  .mobile-menu nav a:last-child{color:#F3A0BD}
+  body.menu-open{overflow:hidden}
+  .site-footer{align-items:flex-start;flex-direction:column}
+  .footer-identity{flex-direction:column;gap:5px}
+  .footer-links{gap:14px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .mobile-menu,.mobile-menu-backdrop{transition:none!important}
+}
+
+/* =========================================================
+   FINAL POLISH: Readdy-inspired MICRO-INTERACTIONS ONLY
+   Preserve existing fonts, sizes, layout, leopard and assets.
+   ========================================================= */
+
+/* Premium bottom-up fill hover without changing button dimensions. */
+.hero .button,
+.contact-actions a,
+.about-teaser a,
+.effect-prompt button,
+.project-copy a{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero .button::before,
+.contact-actions a::before,
+.about-teaser a::before,
+.effect-prompt button::before,
+.project-copy a::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:0;right:0;bottom:0;
+  height:0;
+  background:#F3A0BD;
+  transition:height .32s cubic-bezier(.22,.75,.22,1);
+}
+.hero .button:hover::before,
+.hero .button:focus-visible::before,
+.contact-actions a:hover::before,
+.contact-actions a:focus-visible::before,
+.about-teaser a:hover::before,
+.about-teaser a:focus-visible::before,
+.effect-prompt button:hover::before,
+.effect-prompt button:focus-visible::before,
+.project-copy a:hover::before,
+.project-copy a:focus-visible::before{height:100%}
+.hero .button:hover,
+.hero .button:focus-visible,
+.effect-prompt button:hover,
+.effect-prompt button:focus-visible{color:#16090F!important}
+.about-teaser a:hover,.about-teaser a:focus-visible{color:#16090F!important;border-color:#F3A0BD!important}
+.project-copy a:hover,.project-copy a:focus-visible{color:#16090F!important}
+
+/* Keep the greeting content optically centred in the pill. */
+.hero .intro-pill{
+  display:inline-grid!important;
+  grid-template-columns:34px auto!important;
+  align-items:center!important;
+  justify-content:center!important;
+  column-gap:9px!important;
+}
+.hero .intro-pill .typed-greeting{
+  display:flex!important;
+  align-items:center!important;
+  min-height:34px!important;
+  line-height:1!important;
+  white-space:nowrap!important;
+}
+
+/* Refine existing reveals only: same elements, calmer movement. */
+.motion-ready .reveal-up{
+  transform:translateY(18px)!important;
+  opacity:0;
+}
+.motion-ready .reveal-up.in-view{
+  transform:translateY(0)!important;
+  opacity:1;
+  transition:opacity .72s cubic-bezier(.22,.75,.22,1),transform .82s cubic-bezier(.22,.75,.22,1)!important;
+}
+.motion-ready .reveal-slow.in-view{transition-duration:.95s!important}
+
+/* Slightly softer interactive lift, no resizing of the cards themselves. */
+.project-copy a,.contact-actions a,.about-teaser a,.hero .button{
+  transition:color .25s ease,border-color .25s ease,transform .25s ease!important;
+}
+.project-copy a:hover,.contact-actions a:hover,.about-teaser a:hover,.hero .button:hover{transform:translateY(-2px)}
+
+@media(prefers-reduced-motion:reduce){
+  .hero .button::before,.contact-actions a::before,.about-teaser a::before,.effect-prompt button::before,.project-copy a::before{transition:none!important}
+  .project-copy a,.contact-actions a,.about-teaser a,.hero .button{transform:none!important}
+}
+
+/* ===== FINAL MICRO-FIX: PILL / HERO SCALE / FOOTER ===== */
+
+/* Compact greeting pill: hug the portrait + text, no empty vertical card space. */
+.intro-pill{
+  width:max-content!important;
+  height:46px!important;
+  min-height:46px!important;
+  max-height:46px!important;
+  padding:5px 15px 5px 5px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  border-radius:999px!important;
+  line-height:1!important;
+}
+.intro-pill > span:first-child{
+  width:34px!important;
+  height:34px!important;
+  min-width:34px!important;
+  min-height:34px!important;
+  flex:0 0 34px!important;
+  margin:0!important;
+}
+.intro-pill img{
+  width:34px!important;
+  height:34px!important;
+  display:block!important;
+  object-fit:cover!important;
+  border-radius:50%!important;
+}
+.typed-greeting{
+  width:auto!important;
+  min-width:0!important;
+  height:auto!important;
+  min-height:0!important;
+  display:inline-block!important;
+  line-height:1!important;
+  margin:0!important;
+  padding:0!important;
+  white-space:nowrap!important;
+  align-self:center!important;
+}
+.typing-caret{
+  height:1em!important;
+  align-self:center!important;
+  margin-left:1px!important;
+}
+
+/* Same editorial font, only slightly smaller hero scale. */
+.hero h1{
+  font-size:clamp(54px,6.6vw,96px)!important;
+}
+
+/* Keep footer social links visually consistent. */
+.site-footer .footer-links,
+footer .footer-links{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.site-footer .footer-links a,
+footer .footer-links a{
+  color:inherit;
+  text-decoration:none;
+}
+
+/* ===== V3 REQUESTED MICRO-FIXES ONLY ===== */
+
+/* 1) IJ prompt uses the EXISTING editorial display font so it gets noticed. */
+.effect-prompt h3,
+.effect-prompt .prompt-title,
+.effect-prompt strong{
+  font-family:var(--display)!important;
+  font-weight:400!important;
+  letter-spacing:-.025em!important;
+}
+.effect-prompt h3,
+.effect-prompt .prompt-title{
+  font-size:clamp(27px,2.2vw,38px)!important;
+  line-height:1.08!important;
+}
+
+/* If the sentence is plain text inside the prompt rather than a heading,
+   style the main text container without changing its wording. */
+.effect-prompt{
+  --prompt-display:var(--display);
+}
+.effect-prompt > div:not(.effect-actions):not(.prompt-kicker){
+  font-family:var(--display);
+}
+
+/* 2) Dark/leopard project tabs always use light text. */
+.project-tab.leopard,
+.project-tab.dark,
+.project-tab[data-dark="true"],
+.project-tab:nth-child(1),
+body.dark .project-tab.leopard,
+body.dark .project-tab.dark{
+  color:#FFF8F5!important;
+}
+.project-tab.leopard *,
+.project-tab.dark *,
+.project-tab[data-dark="true"] *,
+.project-tab:nth-child(1) *{
+  color:#FFF8F5!important;
+}
+
+/* 3) Existing scroll reveals: more visible and slower, no new motion system. */
+.motion-ready .reveal-motion{
+  transition-duration:1.35s!important;
+  transition-timing-function:cubic-bezier(.16,.72,.22,1)!important;
+}
+.motion-ready .reveal-motion.from-left{transform:translateX(-48px)!important}
+.motion-ready .reveal-motion.from-right{transform:translateX(48px)!important}
+.motion-ready .reveal-motion.rise{transform:translateY(38px)!important}
+.motion-ready .reveal-motion.in-view{
+  transform:translate(0,0)!important;
+}
+.motion-ready .reveal-up{
+  transform:translateY(34px)!important;
+  transition-duration:1.25s!important;
+}
+.motion-ready .reveal-up.in-view{transform:translateY(0)!important}
+
+/* 4) Footer: reference layout — identity left, compact links right. */
+.final-footer{
+  min-height:132px!important;
+  padding:30px max(7vw,34px)!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:40px!important;
+}
+.final-footer .footer-identity{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:8px!important;
+  flex:0 1 auto!important;
+}
+.final-footer .footer-links{
+  margin-left:auto!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  gap:28px!important;
+  flex-wrap:nowrap!important;
+}
+.final-footer .footer-links a,
+.final-footer .footer-links .pending-link{
+  white-space:nowrap!important;
+  opacity:.78;
+}
+.final-footer .footer-links a:hover{opacity:1}
+.final-footer .back-top{
+  border:1px solid rgba(255,255,255,.25)!important;
+  border-radius:999px!important;
+  padding:11px 18px!important;
+}
+@media(max-width:720px){
+  .final-footer{
+    align-items:flex-start!important;
+    flex-direction:column!important;
+    gap:24px!important;
+  }
+  .final-footer .footer-links{
+    margin-left:0!important;
+    justify-content:flex-start!important;
+    flex-wrap:wrap!important;
+    gap:16px 22px!important;
+  }
+}
+
+/* 5) ABOUT: colour overlay ONLY. Existing leopard image stays untouched. */
+.about-teaser::after{
+  background:
+    radial-gradient(circle at 78% 24%,rgba(129,35,68,.52) 0%,rgba(90,11,46,.30) 30%,transparent 56%),
+    radial-gradient(circle at 18% 76%,rgba(28,5,15,.48) 0%,transparent 48%),
+    linear-gradient(125deg,rgba(55,5,25,.88) 0%,rgba(102,16,50,.76) 48%,rgba(29,4,15,.90) 100%)!important;
+}
+body.dark .about-teaser::after{
+  background:
+    radial-gradient(circle at 76% 22%,rgba(104,22,54,.42) 0%,transparent 48%),
+    linear-gradient(125deg,rgba(15,4,9,.91),rgba(72,8,34,.78) 52%,rgba(9,3,7,.94))!important;
+}
+
+/* 6) Button hierarchy + translucent WHITE-film hover.
+   Existing dark-section pink primary buttons remain pink. */
+a.button,button.button,
+.hero-actions a,.contact-actions a,
+.project-cta,.about-cta,
+.effect-prompt button,.audio button,.lenscontrols button{
+  position:relative!important;
+  overflow:hidden!important;
+  isolation:isolate;
+}
+a.button::after,button.button::after,
+.hero-actions a::after,.contact-actions a::after,
+.project-cta::after,.about-cta::after,
+.effect-prompt button::after,.audio button::after,.lenscontrols button::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:rgba(255,255,255,.18)!important;
+  transform:translateY(102%);
+  transition:transform .38s cubic-bezier(.2,.75,.25,1);
+  pointer-events:none;
+}
+a.button:hover::after,button.button:hover::after,
+.hero-actions a:hover::after,.contact-actions a:hover::after,
+.project-cta:hover::after,.about-cta:hover::after,
+.effect-prompt button:hover::after,.audio button:hover::after,.lenscontrols button:hover::after{
+  transform:translateY(0);
+}
+
+/* Neutral secondary buttons stay outline; no pink fill on hover. */
+.button.secondary,
+.hero-actions a.secondary,
+.contact-actions a.secondary,
+.about-cta,
+.project-cta{
+  background:transparent!important;
+}
+
+/* On dark surfaces, existing pink primary remains the primary treatment. */
+.hero .button.primary,
+.hero-actions .primary,
+.about-teaser .button.primary,
+.about-teaser .primary{
+  background:var(--pink)!important;
+}
+
+/* ===== V4 REQUESTED INTERACTION POLISH ONLY ===== */
+
+/* IJ prompt: Instrument Sans, noticeable through scale rather than display-serif styling. */
+.effect-prompt .prompt-title{
+  font-family:"Instrument Sans","Trebuchet MS",Arial,sans-serif!important;
+  font-size:clamp(28px,2.05vw,34px)!important;
+  font-weight:500!important;
+  line-height:1.16!important;
+  letter-spacing:-.025em!important;
+}
+
+/* Button hover film: neutral translucent white, never a replacement pink fill. */
+a.button::after,button.button::after,
+.hero-actions a::after,.contact-actions a::after,
+.project-cta::after,.about-cta::after,
+.effect-prompt button::after,.audio button::after,.lenscontrols button::after{
+  background:rgba(255,255,255,.16)!important;
+}
+
+/* Secondary/outline buttons on dark surfaces must keep readable white copy/borders. */
+.hero .secondary,
+.hero-actions .secondary,
+.about-teaser .secondary,
+.about-teaser .about-cta,
+body.dark .secondary,
+body.dark .button.secondary{
+  color:#FFFFFF!important;
+  border-color:rgba(255,255,255,.72)!important;
+}
+.hero .secondary *,
+.hero-actions .secondary *,
+.about-teaser .secondary *,
+.about-teaser .about-cta *{
+  color:#FFFFFF!important;
+}
+
+/* Pink primary buttons on dark surfaces stay pink and darken subtly on hover. */
+.hero .primary,
+.hero-actions .primary,
+.about-teaser .primary{
+  transition:filter .28s ease,transform .28s ease!important;
+}
+.hero .primary:hover,
+.hero-actions .primary:hover,
+.about-teaser .primary:hover{
+  filter:brightness(.90) saturate(.96)!important;
+}
+
+/* Maroon primary buttons keep their base colour; white film supplies the hover state. */
+.contact-actions .primary,
+.effect-prompt button{
+  transition:filter .28s ease,transform .28s ease!important;
+}
+
+/* Footer links get character without becoming another nav bar. */
+.final-footer .footer-links a:not(.back-top){
+  position:relative;
+  padding-bottom:4px;
+  opacity:.78;
+  transition:opacity .24s ease;
+}
+.final-footer .footer-links a:not(.back-top)::after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:1px;
+  background:currentColor;
+  transform:scaleX(0);
+  transform-origin:right center;
+  transition:transform .30s cubic-bezier(.2,.75,.25,1);
+}
+.final-footer .footer-links a:not(.back-top):hover{
+  opacity:1;
+}
+.final-footer .footer-links a:not(.back-top):hover::after{
+  transform:scaleX(1);
+  transform-origin:left center;
+}
+
+/* Back to top is a separate utility, not part of the social/contact cluster. */
+.final-footer .back-top{
+  margin-left:18px!important;
+  color:#F3A0BD!important;
+  border-color:rgba(243,160,189,.46)!important;
+  background:rgba(243,160,189,.06)!important;
+  transition:background .25s ease,border-color .25s ease,color .25s ease!important;
+}
+.final-footer .back-top:hover{
+  background:rgba(243,160,189,.14)!important;
+  border-color:rgba(243,160,189,.72)!important;
+  color:#FFD8E6!important;
+}
+@media(max-width:720px){
+  .final-footer .back-top{
+    margin-left:8px!important;
+  }
+}
+
+/* ===== V5 VERIFIED SOURCE FIXES ===== */
+
+/* IJ prompt: target the actual STRONG element that owns the sentence. */
+.effect-prompt .prompt-title strong#effectText{
+  font-family:"Instrument Sans","Trebuchet MS",Arial,sans-serif!important;
+  font-size:clamp(28px,2.05vw,34px)!important;
+  font-weight:500!important;
+  line-height:1.16!important;
+  letter-spacing:-.025em!important;
+}
+
+/* Kill the OLD solid-pink ::before hover layer. */
+.hero .button::before,
+.contact-actions a::before,
+.about-teaser a::before,
+.effect-prompt button::before,
+.project-copy a::before{
+  background:rgba(255,255,255,.16)!important;
+}
+
+/* Primary pink buttons on dark surfaces: no white sweep; simply deepen slightly. */
+.hero .primary::before,
+.about-teaser .primary::before{
+  display:none!important;
+}
+.hero .primary:hover,
+.hero .primary:focus-visible,
+.about-teaser .primary:hover,
+.about-teaser .primary:focus-visible{
+  filter:brightness(.88) saturate(.96)!important;
+  color:#16090F!important;
+}
+
+/* Outline/secondary controls on dark surfaces: white copy and a soft white-film sweep. */
+.hero .secondary,
+.hero .placeholder-button.ghost,
+.about-teaser .about-cta,
+body.dark .contact-actions a + a{
+  background:transparent!important;
+  color:#fff!important;
+  border-color:rgba(255,255,255,.72)!important;
+}
+.hero .secondary:hover,
+.hero .secondary:focus-visible,
+.hero .placeholder-button.ghost:hover,
+.hero .placeholder-button.ghost:focus-visible,
+.about-teaser .about-cta:hover,
+.about-teaser .about-cta:focus-visible{
+  color:#fff!important;
+  border-color:#fff!important;
+}
+
+/* Maroon primary controls: preserve maroon and let translucent white film move over them. */
+.effect-prompt button::before,
+.contact-actions a:first-of-type::before{
+  background:rgba(255,255,255,.16)!important;
+}
+.effect-prompt button:hover,
+.effect-prompt button:focus-visible{
+  color:inherit!important;
+}
+
+/* Cursor expansion: target actual clickable controls in this build. */
+@media(pointer:fine){
+  .cursor.button-hover{
+    width:52px!important;
+    height:52px!important;
+    background:rgba(255,255,255,.08)!important;
+  }
+}
+
+/* Footer character + clear grouping. */
+.final-footer .footer-links{gap:26px!important}
+.final-footer .footer-links a:not(.back-top),
+.final-footer .footer-links .pending-link{
+  position:relative!important;
+  padding-bottom:4px!important;
+}
+.final-footer .footer-links a:not(.back-top)::after,
+.final-footer .footer-links .pending-link::after{
+  content:""!important;
+  position:absolute!important;
+  left:0!important;right:0!important;bottom:0!important;
+  height:1px!important;
+  background:currentColor!important;
+  transform:scaleX(0)!important;
+  transform-origin:right center!important;
+  transition:transform .3s cubic-bezier(.2,.75,.25,1)!important;
+}
+.final-footer .footer-links a:not(.back-top):hover::after,
+.final-footer .footer-links .pending-link:hover::after{
+  transform:scaleX(1)!important;
+  transform-origin:left center!important;
+}
+.final-footer .back-top{
+  margin-left:28px!important;
+  color:#F3A0BD!important;
+  border:1px solid rgba(243,160,189,.5)!important;
+  background:rgba(243,160,189,.07)!important;
+}
+
+/* ===== FINAL STABLE TYPOGRAPHY + MICRO-INTERACTIONS ===== */
+
+/* Fonts only: preserve all existing sizes and spacing. */
+html,body,p,li,small,label,input,textarea,select,
+.site-nav,.site-nav a,.site-nav button,
+button,.button,a.button,
+.hero-actions a,.contact-actions a,
+.project-tab,.project-cta,.about-cta,
+.effect-prompt button,.audio button,.lenscontrols button,
+.section-label,.project-copy,.role,.intro-pill,
+.footer-links,.footer-identity,.mobile-menu,.mobile-menu a,
+.chips,.chip{
+  font-family:"DM Sans",Arial,sans-serif!important;
+}
+h1,h2,h3,h1 em,h2 em,h3 em,.hero h1 em{
+  font-family:"Instrument Serif",Georgia,serif!important;
+  font-weight:400!important;
+}
+h1 em,h2 em,h3 em,.hero h1 em{font-style:italic!important}
+
+/* IMPORTANT: style the EXISTING prompt text only. Do not change its container geometry. */
+.effect-prompt .prompt-title,
+.effect-prompt strong{
+  font-family:"Instrument Serif",Georgia,serif!important;
+  font-weight:400!important;
+  font-style:normal!important;
+  font-size:30px!important;
+  line-height:1.08!important;
+  letter-spacing:-.025em!important;
+}
+.effect-prompt small,
+.effect-prompt .prompt-kicker{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-weight:400!important;
+}
+
+/* Dark project tabs: guaranteed readable. */
+.project-tab.leopard,.project-tab.dark,.project-tab[data-dark="true"],
+.project-tab:nth-child(1),
+.project-tab.leopard *,.project-tab.dark *,.project-tab[data-dark="true"] *,
+.project-tab:nth-child(1) *{
+  color:#FFF8F5!important;
+}
+
+/* Existing section reveal, only slower/more visible. */
+.motion-ready .reveal-motion{
+  transition-duration:1.25s!important;
+  transition-timing-function:cubic-bezier(.16,.72,.22,1)!important;
+}
+.motion-ready .reveal-motion.from-left{transform:translateX(-44px)!important}
+.motion-ready .reveal-motion.from-right{transform:translateX(44px)!important}
+.motion-ready .reveal-motion.rise{transform:translateY(34px)!important}
+.motion-ready .reveal-motion.in-view{transform:translate(0,0)!important}
+
+/* About: colour overlay only; leopard image remains exactly as-is. */
+.about-teaser::after{
+  background:
+    radial-gradient(circle at 78% 24%,rgba(129,35,68,.50) 0%,rgba(90,11,46,.28) 30%,transparent 56%),
+    radial-gradient(circle at 18% 76%,rgba(28,5,15,.46) 0%,transparent 48%),
+    linear-gradient(125deg,rgba(55,5,25,.87) 0%,rgba(102,16,50,.75) 48%,rgba(29,4,15,.90) 100%)!important;
+}
+
+/* Neutral white-film hover on standard buttons. */
+a.button::before,button.button::before,
+.hero-actions a::before,.contact-actions a::before,
+.project-cta::before,.about-cta::before,
+.effect-prompt button::before,.audio button::before,.lenscontrols button::before{
+  background:rgba(255,255,255,.16)!important;
+}
+
+/* Outline buttons on dark surfaces remain readable. */
+.hero .secondary,.hero-actions .secondary,
+.about-teaser .secondary,.about-teaser .about-cta,
+body.dark .secondary,body.dark .button.secondary{
+  color:#fff!important;
+  border-color:rgba(255,255,255,.72)!important;
+}
+
+/* Pink primaries on dark surfaces remain pink and subtly darken. */
+.hero .primary:hover,.hero-actions .primary:hover,.about-teaser .primary:hover{
+  filter:brightness(.90) saturate(.96)!important;
+}
+
+/* Footer hover character + separate Back to top utility. */
+.final-footer .footer-links a:not(.back-top),
+.site-footer .footer-links a:not(.back-top){
+  position:relative;
+  padding-bottom:4px;
+}
+.final-footer .footer-links a:not(.back-top)::after,
+.site-footer .footer-links a:not(.back-top)::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:currentColor;
+  transform:scaleX(0);
+  transform-origin:right center;
+  transition:transform .3s cubic-bezier(.2,.75,.25,1);
+}
+.final-footer .footer-links a:not(.back-top):hover::after,
+.site-footer .footer-links a:not(.back-top):hover::after{
+  transform:scaleX(1);transform-origin:left center;
+}
+.final-footer .back-top,.site-footer .back-top{
+  margin-left:18px!important;
+  color:#F3A0BD!important;
+  border-color:rgba(243,160,189,.46)!important;
+}
+
+/* ===== FINAL SINGLE FONT FIX — NOTHING ELSE ===== */
+#ijPromptSentence{
+  font-family:"Instrument Serif",Georgia,serif!important;
+  font-weight:400!important;
+  font-style:normal!important;
+}
+#ijPromptSentence *{
+  font-family:"Instrument Serif",Georgia,serif!important;
+  font-weight:400!important;
+}
+
+/* ===== END-OF-DAY MOTION POLISH ===== */
+.motion-ready .reveal-motion{transition-duration:1.25s!important;transition-timing-function:cubic-bezier(.16,.72,.22,1)!important}.motion-ready .reveal-motion.from-left{transform:translateX(-48px)!important}.motion-ready .reveal-motion.from-right{transform:translateX(48px)!important}.motion-ready .reveal-motion.rise{transform:translateY(38px)!important}.motion-ready .reveal-motion.in-view{transform:translate(0,0)!important}
+
+.ij-prompt-serif{font-family:"Instrument Serif",Georgia,serif!important;font-weight:400!important;font-size:30px!important;line-height:1.08!important}
+.work{background-image:repeating-linear-gradient(118deg,rgba(90,11,46,.025) 0 1px,transparent 1px 38px)!important}
+
+/* FINAL LINK FIX ONLY: keep existing card CTA visible and clickable */
+.project-copy .project-cta{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:max-content!important;
+  margin-top:14px!important;
+  padding:9px 14px!important;
+  border:1px solid currentColor!important;
+  border-radius:999px!important;
+  color:var(--ink,#171417)!important;
+  background:rgba(255,255,255,.76)!important;
+  text-decoration:none!important;
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  line-height:1!important;
+  position:relative!important;
+  z-index:5!important;
+}
+.project-copy .project-cta:hover{
+  background:var(--maroon,#5A0B2E)!important;
+  border-color:var(--maroon,#5A0B2E)!important;
+  color:#fff!important;
+}
+html[data-theme="dark"] .project-copy .project-cta{
+  background:rgba(255,255,255,.08)!important;
+  border-color:rgba(255,255,255,.72)!important;
+  color:#fff!important;
+}
+html[data-theme="dark"] .project-copy .project-cta:hover{
+  background:#F3A0BD!important;
+  border-color:#F3A0BD!important;
+  color:#260815!important;
+}
+
+.about-visual{isolation:isolate}.about-visual img{width:100%!important;height:auto!important;max-height:500px!important;object-fit:contain!important;object-position:center!important;border-radius:0!important;filter:drop-shadow(0 24px 28px rgba(10,0,5,.25))!important;transition:filter .18s ease,transform .18s ease}.about-visual:hover img{animation:homeFuzz .42s steps(2,end) 1}@keyframes homeFuzz{0%{transform:translate(0)}25%{transform:translate(-2px,1px);filter:contrast(1.08)}50%{transform:translate(3px,-1px);filter:contrast(1.12) saturate(.9)}75%{transform:translate(-1px,0)}100%{transform:translate(0)}}
+@media(max-width:820px){.project-stack{display:block!important}.project{position:sticky!important;top:84px!important;margin-bottom:58px!important;min-height:auto!important}.project-tab{z-index:2!important}.project-art{min-height:280px!important}.project-copy{min-height:310px}.about-visual img{max-height:430px!important}}
+@media(max-width:520px){.project{top:78px!important;padding:13px!important}.project-art{min-height:230px!important}.project-copy h3{font-size:42px!important}.project-copy{min-height:290px}}
+
+/* PRE-LAUNCH UX REBUILD */
+.quick-dock{overflow:visible!important}
+.dock-shell{padding-bottom:26px!important}
+.dock-item{position:relative!important}
+.dock-tip{
+  display:block!important;opacity:1!important;visibility:visible!important;
+  position:absolute!important;top:calc(100% + 7px)!important;bottom:auto!important;
+  left:50%!important;transform:translateX(-50%)!important;
+  padding:0!important;background:transparent!important;box-shadow:none!important;
+  color:inherit!important;font-family:"DM Sans",sans-serif!important;font-size:9px!important;
+  font-weight:600!important;letter-spacing:.02em!important;white-space:nowrap!important;
+}
+.dock-item.active .dock-tip{transform:translateX(-50%)!important}
+.effect-intro{max-width:1120px;margin:0 auto;padding:92px 6vw 28px;display:grid;grid-template-columns:1fr auto;column-gap:44px;align-items:end}
+.effect-intro h2{font-family:var(--ij-display)!important;font-size:clamp(52px,6.5vw,92px);line-height:.92;letter-spacing:-.045em;margin:0}
+.effect-intro>p{grid-column:1;max-width:680px;margin:18px 0 0;color:var(--mut);font-size:16px;line-height:1.6}
+.effect-intro #effectButton{grid-column:2;grid-row:1/3;align-self:center;min-width:150px;padding:15px 20px;border-radius:999px;border:0;background:var(--maroon,#5a0b2e);color:#fff;font:600 14px "DM Sans";display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .25s,filter .25s}
+.effect-intro #effectButton:hover{transform:scale(1.035);filter:brightness(1.08)}
+.effect-intro #effectButton small{font:700 8px "DM Sans";letter-spacing:.1em;padding:5px 7px;border-radius:99px;background:rgba(255,255,255,.16)}
+.effect-stage{scroll-margin-top:100px}
+.good-copy .discipline-line{font:500 15px/1.4 "DM Sans";color:var(--mut);margin:-2px 0 14px}
+.thinking>div:first-child>p{font-size:16px;color:var(--mut)}
+.about-teaser-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.about-linkedin{display:inline-flex;align-items:center;padding:11px 17px;border-radius:999px;border:1px solid currentColor;color:inherit;text-decoration:none;font:600 12px "DM Sans"}
+html[data-theme="dark"] .effect-intro #effectButton{background:#f3a0bd;color:#2b0817}
+@media(max-width:720px){
+ .quick-dock{display:none!important}
+ .effect-intro{grid-template-columns:1fr;padding:70px 22px 24px}
+ .effect-intro #effectButton{grid-column:1;grid-row:auto;justify-self:start;margin-top:22px}
+ .effect-intro>p{grid-column:1}
+}
+
+/* ===== UX REBUILD VISUAL CORRECTIONS ===== */
+
+/* Keep the new intro as one aligned editorial block. */
+.effect-intro{
+  width:min(1120px,88vw)!important;
+  max-width:none!important;
+  margin:0 auto!important;
+  padding:92px 0 34px!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) auto!important;
+  grid-template-areas:
+    "title button"
+    "copy button"!important;
+  column-gap:clamp(30px,5vw,70px)!important;
+  row-gap:16px!important;
+  align-items:center!important;
+}
+.effect-intro h2{
+  grid-area:title!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:left!important;
+  font-family:"Instrument Serif",Georgia,serif!important;
+  font-weight:400!important;
+}
+.effect-intro>p{
+  grid-area:copy!important;
+  width:min(100%,680px)!important;
+  max-width:680px!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:left!important;
+}
+.effect-intro #effectButton{
+  grid-area:button!important;
+  align-self:center!important;
+  justify-self:end!important;
+}
+
+/* Dock: the item owns both icon and label. No fixed label frame. */
+.quick-dock{
+  bottom:16px!important;
+  overflow:visible!important;
+}
+.dock-shell{
+  width:max-content!important;
+  min-width:0!important;
+  height:auto!important;
+  min-height:92px!important;
+  padding:8px 11px 9px!important;
+  display:flex!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  gap:8px!important;
+  overflow:visible!important;
+}
+.dock-item{
+  width:max-content!important;
+  min-width:64px!important;
+  height:auto!important;
+  min-height:82px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:6px!important;
+  flex:none!important;
+  position:relative!important;
+  text-decoration:none!important;
+  transform-origin:center 32px!important;
+}
+.dock-icon{
+  position:relative!important;
+  inset:auto!important;
+  display:block!important;
+  flex:0 0 64px!important;
+  width:64px!important;
+  height:64px!important;
+}
+.dock-tip{
+  position:static!important;
+  display:block!important;
+  width:max-content!important;
+  max-width:none!important;
+  min-width:0!important;
+  height:auto!important;
+  margin:0!important;
+  padding:0 2px!important;
+  transform:none!important;
+  opacity:1!important;
+  visibility:visible!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  color:#3b3035!important;
+  text-align:center!important;
+  font:600 9px/1.15 "DM Sans",Arial,sans-serif!important;
+  letter-spacing:0!important;
+  white-space:nowrap!important;
+}
+.dock-item.active .dock-tip{
+  transform:none!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] .dock-tip,
+.hero .dock-tip{
+  background:transparent!important;
+  color:rgba(255,255,255,.82)!important;
+}
+
+/* Both About CTAs are the exact same control size. */
+.about-teaser-actions{
+  display:flex!important;
+  align-items:stretch!important;
+  gap:10px!important;
+  flex-wrap:wrap!important;
+}
+.about-teaser-actions .about-cta,
+.about-teaser-actions .about-linkedin{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:42px!important;
+  margin:0!important;
+  padding:12px 18px!important;
+  border-radius:999px!important;
+  box-sizing:border-box!important;
+  font:600 12px/1 "DM Sans",Arial,sans-serif!important;
+  text-decoration:none!important;
+}
+.about-teaser-actions .about-cta{
+  border:1px solid var(--maroon,#5a0b2e)!important;
+}
+.about-teaser-actions .about-linkedin{
+  border:1px solid currentColor!important;
+}
+
+@media(max-width:720px){
+  .effect-intro{
+    width:auto!important;
+    margin:0 22px!important;
+    padding:70px 0 26px!important;
+    grid-template-columns:1fr!important;
+    grid-template-areas:"title" "copy" "button"!important;
+  }
+  .effect-intro #effectButton{justify-self:start!important;margin-top:8px!important}
+}
+
+/* ===== EXPERIENCE INTRO ALIGNMENT — FINAL =====
+   Match the heading/CTA composition to the content block below. */
+.effect-intro{
+  width:min(1240px,100%)!important;
+  max-width:1240px!important;
+  margin:0 auto!important;
+  padding:92px 0 34px!important;
+  grid-template-columns:minmax(0,820px) auto!important;
+  justify-content:space-between!important;
+  column-gap:clamp(28px,4vw,64px)!important;
+}
+.effect-intro h2,
+.effect-intro>p{
+  justify-self:start!important;
+  text-align:left!important;
+}
+.effect-intro #effectButton{
+  justify-self:start!important;
+  align-self:center!important;
+  margin-right:clamp(18px,3vw,46px)!important;
+}
+@media(max-width:1300px){
+  .effect-intro{
+    width:auto!important;
+    margin-left:clamp(20px,6vw,90px)!important;
+    margin-right:clamp(20px,6vw,90px)!important;
+  }
+}
+@media(max-width:720px){
+  .effect-intro{
+    width:auto!important;
+    margin:0 22px!important;
+    padding:70px 0 26px!important;
+    grid-template-columns:1fr!important;
+  }
+  .effect-intro #effectButton{
+    margin-right:0!important;
+  }
+}
+
+/* ABOUT PREVIEW CTA HIERARCHY */
+.about-teaser-actions .about-cta{
+  background:transparent!important;
+  color:#fff!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  min-height:42px!important;
+  padding:12px 18px!important;
+}
+.about-teaser-actions .about-linkedin{
+  min-height:42px!important;
+  padding:12px 8px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  color:#fff!important;
+  text-decoration:none!important;
+  position:relative!important;
+}
+.about-teaser-actions .about-linkedin::after{
+  content:"";position:absolute;left:8px;right:8px;bottom:6px;height:1px;
+  background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .22s ease;
+}
+.about-teaser-actions .about-linkedin:hover::after{transform:scaleX(1)}
+
+/* FINAL: Home About LinkedIn is a true text CTA, never a glass/button surface. */
+.about-teaser-actions .about-linkedin,
+.about-teaser .about-teaser-actions .about-linkedin{
+  display:inline-flex!important;
+  width:max-content!important;
+  min-width:0!important;
+  min-height:42px!important;
+  height:auto!important;
+  margin:0!important;
+  padding:12px 2px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:none!important;
+  background-image:none!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  overflow:visible!important;
+  color:#fff!important;
+  text-decoration:none!important;
+  position:relative!important;
+  font:600 12px/1 "DM Sans",Arial,sans-serif!important;
+}
+.about-teaser .about-teaser-actions .about-linkedin::before{display:none!important;content:none!important}
+.about-teaser .about-teaser-actions .about-linkedin::after{
+  display:block!important;
+  content:""!important;
+  position:absolute!important;
+  inset:auto 2px 7px 2px!important;
+  height:1px!important;
+  background:#f3a0bd!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  transform:scaleX(0)!important;
+  transform-origin:left center!important;
+  transition:transform .22s ease!important;
+}
+.about-teaser .about-teaser-actions .about-linkedin:hover::after,
+.about-teaser .about-teaser-actions .about-linkedin:focus-visible::after{
+  transform:scaleX(1)!important;
+}
