@@ -1,30 +1,109 @@
-<html><head><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="about.css"><link rel="stylesheet" href="site.css"></head><body><header class="site-nav">
-<a class="logo" href="index.html#home" aria-label="Ijeoma Onyechi — Home"><img src="assets/final-logo.png" alt="Ijeoma — Product & Learning Experience Designer"></a>
-<nav class="desktop-nav"><a href="index.html#home">Home</a><a href="work.html">Work</a><a href="about.html" class="active">About</a><a href="contact.html">Contact</a></nav>
-<a class="desktop-linkedin" href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
-<div class="nav-actions"><button id="themeToggle" type="button" aria-label="Toggle light and dark theme">◐</button><button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button></div>
-</header>
-<div id="mobileBackdrop" class="mobile-menu-backdrop"></div>
-<aside id="mobileMenu" class="mobile-menu" aria-label="Mobile navigation">
-  <div class="mobile-menu-head">
-    <span>MENU</span>
-    <button id="menuClose" type="button" aria-label="Close menu">×</button>
-  </div>
-  <nav class="mobile-menu-links" aria-label="Mobile menu">
-    <a href="index.html">Home</a>
-    <a href="work.html">Work</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a>
-  </nav>
-</aside><main><section class="aher"><div class="copy reveal"><span class="eyebrow">ABOUT</span><h1>A little more<br>about <em>me.</em></h1><p>I design across products and learning, but the path here started with Computer Science and a lot of curiosity about how people use, understand and experience technology.</p><div class="hero-actions"><a class="hero-primary" href="https://docs.google.com/document/d/1IhLzN2mtbFAxPHP6TQ5-xIh7ZbsFOiseLbBG6TVNmtc/edit?usp=sharing" target="_blank" rel="noreferrer">View CV</a><a class="hero-secondary" href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a></div></div><div class="photo reveal"><img src="assets/about-cutout.png"><small></small></div></section><section class="course"><div class="reveal"><h2>About me in<br><em>60 seconds.</em></h2><p>Get to know me real quick. Three tiny chapters and a question at the end.</p></div><div class="lesson reveal"><div class="tabs"><b>01</b><span>02</span><span>03</span><span>✓</span></div><div class="lessonbody"><small id="lab">CHAPTER 01 / HOW I GOT HERE</small><h3 id="ttl">Computer Science → Product Design → Learning Design.</h3><p id="txt">I started with how technology works, moved into how people use it, and now spend a lot of time thinking about how people understand and learn through it.</p><button id="next">Next chapter</button></div></div></section><section class="journey">
-  
-  <h2 class="reveal">The slightly<br><em>longer version.</em></h2>
-  <p class="journey-intro reveal">The short version is that each step added another layer to how I think about design. Here is the actual timeline.</p>
-  <div class="timeline">
-    <article class="reveal from-left"><b>01</b><small>FIRST DEGREE</small><h3>Computer Science</h3><p><strong>Babcock University</strong><br>I started by learning how technology works: systems, programming, logic and the technical foundations behind digital products.</p></article>
-    <article class="reveal from-right"><b>02</b><small>2022 →</small><h3>Product Design</h3><p>I moved into Product Design in 2022, shifting my focus from how technology works to how people actually experience it. I have since designed digital products, interfaces and interaction concepts.</p></article>
-    <article class="reveal from-left"><b>03</b><small>2026 →</small><h3>Learning Design</h3><p>In 2026, I began working more intentionally with learning experiences: how information is structured, how people engage with it, and how design can support understanding and application.</p></article>
-    <article class="reveal from-right"><b>04</b><small>CURRENTLY</small><h3>M.Ed. Learning Design &amp; Technologies</h3><p><strong>Arizona State University</strong><br>I am currently completing my M.Ed. in Learning Design and Technologies as a Mastercard Foundation Scholar, bringing my technology, product and learning design experience together.</p></article>
-  </div>
-</section><section class="serious"><h2>Need the formal version?</h2><a class="serious-action" href="https://docs.google.com/document/d/1IhLzN2mtbFAxPHP6TQ5-xIh7ZbsFOiseLbBG6TVNmtc/edit?usp=sharing" target="_blank" rel="noreferrer">View CV</a><a class="serious-action" href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a><a class="serious-action" href="https://www.behance.net/ijeoma_onyechi" target="_blank" rel="noreferrer">Behance</a></section></main><footer><span>© Ijeoma Onyechi</span><span>Product + Learning Experience Designer</span><span><a href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank">LinkedIn</a>　<a href="https://www.behance.net/ijeoma_onyechi" target="_blank">Behance</a></span></footer><script src="about.js"></script><script src="site.js"></script></body></html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+
+<body>
+  <header class="site-nav">
+    <a class="logo" href="index.html#home" aria-label="Ijeoma Onyechi — Home"><img src="assets/final-logo.png"
+        alt="Ijeoma — Product & Learning Experience Designer"></a>
+    <nav class="desktop-nav"><a href="index.html#home">Home</a><a href="work.html">Work</a><a href="about.html"
+        class="active">About</a><a href="contact.html">Contact</a></nav>
+    <a class="desktop-linkedin" href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank"
+      rel="noreferrer" aria-label="LinkedIn">in</a>
+    <div class="nav-actions"><button id="themeToggle" type="button"
+        aria-label="Toggle light and dark theme">◐</button><button id="menuToggle" class="menu-toggle" type="button"
+        aria-label="Open menu" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button></div>
+  </header>
+  <div id="mobileBackdrop" class="mobile-menu-backdrop"></div>
+  <aside id="mobileMenu" class="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu-head">
+      <span>MENU</span>
+      <button id="menuClose" type="button" aria-label="Close menu">×</button>
+    </div>
+    <nav class="mobile-menu-links" aria-label="Mobile menu">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a>
+    </nav>
+  </aside>
+  <main>
+    <section class="aher">
+      <div class="copy reveal"><span class="eyebrow">ABOUT</span>
+        <h1>A little more<br>about <em>me.</em></h1>
+        <p>I design across products and learning, but the path here started with Computer Science and a lot of curiosity
+          about how people use, understand and experience technology.</p>
+        <div class="hero-actions"><a class="hero-primary"
+            href="https://docs.google.com/document/d/1IhLzN2mtbFAxPHP6TQ5-xIh7ZbsFOiseLbBG6TVNmtc/edit?usp=sharing"
+            target="_blank" rel="noreferrer">View CV</a><a class="hero-secondary"
+            href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo reveal"><img src="assets/about-cutout.png"><small></small></div>
+    </section>
+    <section class="course">
+      <div class="reveal">
+        <h2>About me in<br><em>60 seconds.</em></h2>
+        <p>Get to know me real quick. Three tiny chapters and a question at the end.</p>
+      </div>
+      <div class="lesson reveal">
+        <div class="tabs"><b>01</b><span>02</span><span>03</span><span>✓</span></div>
+        <div class="lessonbody"><small id="lab">CHAPTER 01 / HOW I GOT HERE</small>
+          <h3 id="ttl">Computer Science → Product Design → Learning Design.</h3>
+          <p id="txt">I started with how technology works, moved into how people use it, and now spend a lot of time
+            thinking about how people understand and learn through it.</p><button id="next">Next chapter</button>
+        </div>
+      </div>
+    </section>
+    <section class="journey">
+
+      <h2 class="reveal">The slightly<br><em>longer version.</em></h2>
+      <p class="journey-intro reveal">The short version is that each step added another layer to how I think about
+        design. Here is the actual timeline.</p>
+      <div class="timeline">
+        <article class="reveal from-left"><b>01</b><small>FIRST DEGREE</small>
+          <h3>Computer Science</h3>
+          <p><strong>Babcock University</strong><br>I started by learning how technology works: systems, programming,
+            logic and the technical foundations behind digital products.</p>
+        </article>
+        <article class="reveal from-right"><b>02</b><small>2022 →</small>
+          <h3>Product Design</h3>
+          <p>I moved into Product Design in 2022, shifting my focus from how technology works to how people actually
+            experience it. I have since designed digital products, interfaces and interaction concepts.</p>
+        </article>
+        <article class="reveal from-left"><b>03</b><small>2026 →</small>
+          <h3>Learning Design</h3>
+          <p>In 2026, I began working more intentionally with learning experiences: how information is structured, how
+            people engage with it, and how design can support understanding and application.</p>
+        </article>
+        <article class="reveal from-right"><b>04</b><small>CURRENTLY</small>
+          <h3>M.Ed. Learning Design &amp; Technologies</h3>
+          <p><strong>Arizona State University</strong><br>I am currently completing my M.Ed. in Learning Design and
+            Technologies as a Mastercard Foundation Scholar, bringing my technology, product and learning design
+            experience together.</p>
+        </article>
+      </div>
+    </section>
+    <section class="serious">
+      <h2>Need the formal version?</h2><a class="serious-action"
+        href="https://docs.google.com/document/d/1IhLzN2mtbFAxPHP6TQ5-xIh7ZbsFOiseLbBG6TVNmtc/edit?usp=sharing"
+        target="_blank" rel="noreferrer">View CV</a><a class="serious-action"
+        href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank" rel="noreferrer">LinkedIn</a><a
+        class="serious-action" href="https://www.behance.net/ijeoma_onyechi" target="_blank"
+        rel="noreferrer">Behance</a>
+    </section>
+  </main>
+  <footer><span>© Ijeoma Onyechi</span><span>Product + Learning Experience Designer</span><span><a
+        href="https://www.linkedin.com/in/ijeoma-onyechi-122383223/" target="_blank">LinkedIn</a>　<a
+        href="https://www.behance.net/ijeoma_onyechi" target="_blank">Behance</a></span></footer>
+  <script src="about.js"></script>
+  <script src="site.js"></script>
+</body>
+
+</html>
